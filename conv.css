@@ -234,3 +234,22 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .hero2 .logos{margin-top:clamp(3rem,9vh,5.5rem)}
 #metodo{border-radius:0;margin:0}
 @media(min-width:900px){.ig{--s:.95;gap:2rem}}@media(min-width:1500px){.ig{--s:1.05}}
+
+/* Segui il mio lavoro: card con anteprima, stile profilo social */
+.scs{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.sc{background:var(--card);border:1px solid #1f1f1f;border-radius:28px;padding:1.4rem;display:flex;flex-direction:column;gap:1.1rem;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s}
+.sc:hover{transform:translateY(-4px);border-color:#333}
+.sc-h{display:flex;align-items:center;gap:1rem}
+.sc-i{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;color:#fff;font:700 1.35rem var(--fb);letter-spacing:-.04em}
+.sc-i b{font:inherit}
+.sc.sig .sc-i{background:linear-gradient(45deg,#f9a03c,#e4385f 50%,#8a3ab9)}
+.sc.li .sc-i{background:#0a66c2}.sc.be .sc-i{background:#1769ff}
+.sc h3{font:500 1.35rem/1.1 var(--fb);letter-spacing:-.03em}.sc small{display:block;color:var(--mute);margin-top:.2rem}
+.sc-b{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;color:#fff;text-decoration:none;font:500 1rem var(--fb);transition:filter .25s,transform .25s}
+.sc-b:hover{filter:brightness(1.12);transform:scale(1.015)}
+.sc.sig .sc-b{background:linear-gradient(45deg,#e4385f,#8a3ab9)}.sc.li .sc-b{background:#0a66c2}.sc.be .sc-b{background:#1769ff}
+.sc-g{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem}
+.sc-g img{width:100%;aspect-ratio:300/236;object-fit:cover;border-radius:12px;display:block;background:#1a1a1d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.sc:hover .sc-g img{transform:scale(1.03)}
+@media(max-width:900px){.scs{grid-template-columns:1fr}.sc{max-width:480px}}
+.sc-g img{height:auto!important}
