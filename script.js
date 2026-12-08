@@ -70,3 +70,18 @@ build();addEventListener('scroll',q,{passive:true});addEventListener('resize',q)
 /* è per te se…: spotlight col cursore + linea in ingresso */
 (()=>{document.querySelectorAll('#per-chi .pains article').forEach(a=>{a.addEventListener('pointermove',e=>{const r=a.getBoundingClientRect();a.style.setProperty('--mx',(e.clientX-r.left)+'px');a.style.setProperty('--my',(e.clientY-r.top)+'px')});a.tabIndex=0});
 if(!('IntersectionObserver'in window))return;const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.6});document.querySelectorAll('#per-chi .pains article').forEach(a=>io.observe(a))})();
+
+/* Motion: lightbox con player completo */
+(()=>{const g=document.querySelector('.grid');if(!g)return;let box,vid,cap,closeB,last;
+const build=()=>{box=document.createElement('div');box.className='lbx';box.hidden=true;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+box.innerHTML="<button class='lbx-x' type='button' aria-label='Chiudi'>&times;</button><figure><video controls playsinline></video><figcaption></figcaption></figure>";
+document.body.appendChild(box);vid=box.querySelector('video');cap=box.querySelector('figcaption');closeB=box.querySelector('.lbx-x');
+box.addEventListener('click',e=>{if(e.target===box||e.target===closeB||e.target.tagName==='FIGURE')close()});
+document.addEventListener('keydown',e=>{if(box.hidden)return;if(e.key==='Escape')close();if(e.key==='Tab'){e.preventDefault();(document.activeElement===closeB?vid:closeB).focus()}})};
+const close=()=>{vid.pause();vid.removeAttribute('src');vid.load();box.hidden=true;document.documentElement.classList.remove('lbx-open');last&&last.focus&&last.focus()};
+const open=card=>{if(!box)build();const v=card.querySelector('video');const src=v.querySelector('source').src;
+g.querySelectorAll('video').forEach(x=>x.pause());
+vid.poster=v.poster;vid.src=src;cap.textContent=(card.querySelector('h3')||{}).textContent||'';closeB.setAttribute('aria-label',window.LANG==='en'?'Close':'Chiudi');
+box.hidden=false;document.documentElement.classList.add('lbx-open');last=card.querySelector('.ph');closeB.focus();vid.play().catch(()=>{})};
+g.addEventListener('click',e=>{const card=e.target.closest('.card[data-cat~=motion],.card[data-cat=motion]');if(!card||!card.querySelector('video'))return;if(e.target.closest('button,a'))return;if(!e.target.closest('.ph'))return;open(card)});
+g.querySelectorAll('.card[data-cat=motion] .ph').forEach(p=>{p.style.cursor='zoom-in';p.tabIndex=0;p.setAttribute('role','button');p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(p.closest('.card'))}})})})();

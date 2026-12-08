@@ -273,3 +273,15 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .grid.masonry .card small{font-size:.85rem}
 @media(max-width:1100px){.grid.masonry{column-count:3}}
 @media(max-width:760px){.grid.masonry{column-count:2;column-gap:.7rem}.grid.masonry .card h3{font-size:.95rem}}
+
+/* lightbox video */
+.lbx{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:clamp(.75rem,3vw,2.5rem);background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);animation:lbin .3s ease both}
+.lbx[hidden]{display:none}
+.lbx figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:.8rem;max-width:100%}
+.lbx video{display:block;max-width:min(94vw,1500px);max-height:86vh;border-radius:20px;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lbx figcaption{color:var(--ink);font:500 1rem var(--fb);text-align:center}
+.lbx-x{position:absolute;top:clamp(.6rem,2vw,1.5rem);right:clamp(.6rem,2vw,1.5rem);width:46px;height:46px;border-radius:50%;border:1px solid #444;background:rgba(0,0,0,.5);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}
+.lbx-x:hover{border-color:var(--lime);color:var(--lime)}
+.lbx-open{overflow:hidden}
+@keyframes lbin{from{opacity:0}to{opacity:1}}
+.grid.masonry .ph:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
