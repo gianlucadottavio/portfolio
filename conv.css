@@ -301,3 +301,5 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 @media(max-width:600px){.lbx-pn{width:38px;height:38px}}
 .lbx-car.one .lbx-pn,.lbx-car.one .lbx-cnt{display:none}
 @media(min-width:1000px){.grid.f4{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:761px){.grid.masonry .card.big{display:block;column-span:all;width:min(100%,820px);margin:.4rem auto 1.6rem}}
+@media(max-width:760px){.grid.masonry .card.big{display:block;column-span:all}}
