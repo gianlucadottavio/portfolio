@@ -51,3 +51,8 @@
 .pd-items h3{font:500 clamp(1.3rem,2.4vw,1.8rem)/1.1 var(--fb);letter-spacing:-.03em}
 .pd-items p{color:var(--mute);font-size:1.05rem;max-width:34em}
 @media(max-width:760px){.pd-items{grid-template-columns:1fr}}
+
+.pd-shots{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.25rem}
+.pd-shots figure{margin:0}
+.pd-shots img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:24px;background:#161616}
+@media(max-width:760px){.pd-shots{grid-template-columns:1fr}}
