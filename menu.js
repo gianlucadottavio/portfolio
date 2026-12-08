@@ -1,0 +1,21 @@
+(()=>{
+const D=[
+['Sezioni','Sections',[['Per te','For you','index.html#per-chi'],['Servizi','Services','index.html#servizi'],['Metodo','Method','index.html#metodo'],['Test brand','Brand quiz','index.html#archetipo'],['Instagram','Instagram','index.html#social'],['Domande frequenti','FAQ','index.html#faq'],['Contatti','Contact','index.html#contatti']]],
+['Pagine','Pages',[['Home','Home','index.html'],['Portfolio','Portfolio','portfolio.html'],['Percorso e CV','Background and résumé','cv.html']]]
+];
+const nav=document.querySelector('header .bar nav');if(!nav)return;
+const here=location.pathname.split('/').pop()||'index.html';
+const b=document.createElement('button');b.type='button';b.className='mbtn';b.id='mbtn';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','mnav');b.innerHTML='<i></i><i></i>';nav.appendChild(b);
+const m=document.createElement('div');m.className='mnav';m.id='mnav';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');
+const els=[];
+const g=document.createElement('div');g.className='mg';
+D.forEach(([ti,te,ls])=>{const c=document.createElement('div'),h=document.createElement('h2'),u=document.createElement('ul');h.textContent=ti;els.push([h,ti,te]);
+ls.forEach(([it,en,href])=>{const li=document.createElement('li'),a=document.createElement('a');a.href=href;a.textContent=it;els.push([a,it,en]);if(href===here)a.setAttribute('aria-current','page');li.appendChild(a);u.appendChild(li)});c.append(h,u);g.appendChild(c)});
+m.appendChild(g);document.body.appendChild(m);
+const tr=()=>{const en=window.LANG==='en';els.forEach(([e,i,n])=>e.textContent=en?n:i);const l=en?'Open menu':'Apri il menù',c=en?'Close menu':'Chiudi il menù';b.setAttribute('aria-label',b.getAttribute('aria-expanded')==='true'?c:l)};
+const set=o=>{b.setAttribute('aria-expanded',o);m.classList.toggle('on',o);document.body.classList.toggle('mopen',o);tr();if(o)m.querySelector('a').focus();else b.focus({preventScroll:true})};
+b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('on'))set(false)});
+document.addEventListener('langchange',tr);tr();
+})();

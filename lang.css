@@ -1,0 +1,7 @@
+.lang{display:flex;border:1px solid #2a2a2a;border-radius:999px;padding:2px}
+.lang button{font:500 .8rem var(--fb);letter-spacing:.02em;color:var(--mute);background:none;border:0;border-radius:999px;padding:.3rem .65rem;cursor:pointer;transition:color .2s,background .2s}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed=true]{background:#fff;color:#000}
+nav a.pill .short{display:none}
+@media(max-width:760px){nav a.pill .full{display:none}nav a.pill .short{display:inline}nav a.pill{padding:.5rem 1rem;font-size:.9rem}}
+@media(max-width:520px){nav a:not(.pill){display:none}.logo{font-size:1rem}}

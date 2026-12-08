@@ -1,0 +1,27 @@
+.mbtn{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:2.6rem;height:2.6rem;padding:0 .8rem;border:1px solid #2a2a2a;border-radius:999px;background:none;cursor:pointer;transition:border-color .2s}
+.mbtn:hover{border-color:var(--lime)}
+.mbtn i{display:block;height:1.5px;background:var(--ink);transition:transform .3s,opacity .3s}
+.mbtn[aria-expanded=true] i:first-child{transform:translateY(3.25px) rotate(45deg)}
+.mbtn[aria-expanded=true] i:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+.top{position:relative;z-index:60}
+.mnav{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.97);padding:6.5rem clamp(1.25rem,4.5vw,4rem) 2rem;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.mnav.on{opacity:1;visibility:visible}
+body.mopen{overflow:hidden}
+.mnav .mg{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2.5rem 3rem}
+.mnav h2{font:italic 400 1.4rem var(--fd);color:var(--lime);margin:0 0 .8rem;letter-spacing:0}
+.mnav ul{list-style:none;padding:0;display:grid;gap:.15rem}
+.mnav a{display:block;text-decoration:none;font:300 clamp(1.8rem,5vw,3rem)/1.15 var(--fb);letter-spacing:-.04em;padding:.15rem 0;color:var(--ink);transition:color .2s,transform .25s}
+.mnav a:hover,.mnav a[aria-current]{color:var(--lime);transform:translateX(6px)}
+#cv .cvtop{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin:0 0 2.5rem;color:var(--mute)}
+.cvg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+.cvh2{font:italic 400 1.5rem var(--fd)!important;color:var(--lime);margin:0 0 1rem!important;letter-spacing:0!important}
+.cvg aside .cvh2:not(:first-child){margin-top:2.5rem!important}
+.cvl{list-style:none;padding:0;margin:0}
+.cvl>li{border-top:1px solid #222;padding:1.1rem 0}
+.cvl h3{font:500 1.2rem var(--fb);letter-spacing:-.03em}
+.cvl h3 span{color:var(--mute);font-weight:400}
+.cvl small{display:block;color:var(--lime);font-size:.85rem;margin:.2rem 0 .4rem}
+.cvl p{color:var(--mute)}
+.cvl li ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--mute);font-size:.95rem}
+.cvt{color:var(--mute);line-height:1.8}
+@media(max-width:820px){.cvg{grid-template-columns:1fr}}
