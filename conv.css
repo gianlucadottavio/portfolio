@@ -225,3 +225,4 @@ nav a.pill{white-space:nowrap}
 @media(max-width:480px){header.top nav{gap:.35rem}header.top nav a.pill{padding:.5rem .75rem;font-size:.85rem}header.top .lang button{min-width:30px;min-height:32px;font-size:.8rem}header.top .mbtn{width:36px;min-width:36px;height:36px}}
 @media(max-width:400px){header.top nav a.pill{display:none}}
 .about .abt-txt p+p{margin-top:1.4em}
+@media(min-width:900px){.hero2 .logos .track{zoom:1.5}}@media(min-width:1600px){.hero2 .logos .track{zoom:1.8}}
