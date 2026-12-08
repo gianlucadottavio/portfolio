@@ -1,5 +1,6 @@
 const f=document.querySelectorAll('.filters button'),c=document.querySelectorAll('.card[data-cat]');
-f.forEach(b=>b.addEventListener('click',()=>{f.forEach(x=>x.setAttribute('aria-pressed',x===b));c.forEach(k=>k.hidden=b.dataset.f!=='tutti'&&!k.dataset.cat.includes(b.dataset.f));}));
+const em=document.querySelector('.empty'),sel=b=>{f.forEach(x=>x.setAttribute('aria-pressed',x===b));let n=0;c.forEach(k=>{const h=!k.dataset.cat.includes(b.dataset.f);k.hidden=h;if(!h)n++});if(em)em.hidden=n>0};
+f.forEach(b=>b.addEventListener('click',()=>sel(b)));if(f.length)sel(f[0]);
 document.querySelectorAll('.track').forEach(t=>[...t.children].forEach(c=>{const n=c.cloneNode(true);n.alt='';n.setAttribute('aria-hidden','true');t.appendChild(n)}));
 /* Carosello hero: le card stanno su un anello 3D visto dall'interno. Ogni card ruota sull'asse Y in base alla sua posizione sull'anello,
    quindi inclinazione e distanze sono coerenti e le card non si sovrappongono. Nessuna pausa al passaggio del mouse (evita i blocchi). */
