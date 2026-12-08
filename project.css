@@ -42,3 +42,12 @@
 .amore ul{list-style:none;padding:0;display:grid;gap:.6rem}.amore a{color:var(--ink);text-decoration:none;border-bottom:1px solid #444}.amore a:hover{border-color:var(--lime)}
 
 .art .cover,.abody figure{margin:2rem 0}.art .cover{margin:0 0 1.5rem}.art figure img{display:block;width:100%;height:auto;border-radius:18px}
+
+.pd-copy .nda{border-left:2px solid var(--lime);padding-left:1.1rem;color:var(--ink)}
+.pd-items{list-style:none;padding:0;margin:2.5rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.pd-items li{background:var(--card);border:1px solid #1f1f1f;border-radius:28px;padding:clamp(1.6rem,3vw,2.4rem);display:flex;flex-direction:column;gap:.8rem;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s}
+.pd-items li:hover{transform:translateY(-4px);border-color:#333}
+.pd-items b{font:300 clamp(2rem,4vw,3rem)/1 var(--fb);letter-spacing:-.05em;color:var(--lime)}
+.pd-items h3{font:500 clamp(1.3rem,2.4vw,1.8rem)/1.1 var(--fb);letter-spacing:-.03em}
+.pd-items p{color:var(--mute);font-size:1.05rem;max-width:34em}
+@media(max-width:760px){.pd-items{grid-template-columns:1fr}}
