@@ -262,3 +262,4 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .qmore{background:none;border:0;border-bottom:1px solid var(--lime);color:var(--lime);font:500 1rem var(--fb);padding:.2rem 0;cursor:pointer;margin-bottom:.4rem}
 .qmore:hover{color:var(--ink);border-color:var(--ink)}
 .qres .qcta{display:none}.qres.open .qcta{display:block;animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+.qres .qcta .ctas{margin:.2rem 0 .6rem}.qres .qcta p{font-size:.95rem;margin-bottom:.4rem}
