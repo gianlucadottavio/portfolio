@@ -28,3 +28,9 @@ body.mopen{overflow:hidden}
 .cvso{display:flex;flex-wrap:wrap;gap.6rem;gap:.6rem;margin:-1.5rem 0 2.5rem}.cvso a,.cvk a{display:inline-flex;align-items:center;gap:.35rem;padding:.45rem .9rem;border:1px solid #2a2a2a;border-radius:999px;color:var(--ink);text-decoration:none;font-size:.95rem;transition:border-color .2s,color .2s}.cvso a:hover,.cvk a:hover,.cvso a:focus-visible,.cvk a:focus-visible{border-color:var(--lime);color:var(--lime)}
 .cvk{list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.6rem}.cvk a span{color:var(--lime)}
 .cvl h3 a.xl{color:inherit;text-decoration:underline;text-decoration-color:#444;text-underline-offset:.2em;transition:color .2s,text-decoration-color .2s}.cvl h3 a.xl:hover,.cvl h3 a.xl:focus-visible{color:var(--lime);text-decoration-color:var(--lime)}
+.lt{--bg:#F6F5F2;--ink:#111113;--mute:#5f636a;--lime:#E65300;background:var(--bg);color:var(--ink);color-scheme:light;padding-bottom:clamp(2rem,5vw,4rem)}
+.lt .cvl>li{border-top-color:#d9d7d1}.lt .cvl li ul{color:var(--mute)}
+.lt .cvso a,.lt .cvk a{border-color:#cfcdc6;color:var(--ink)}.lt .cvso a:hover,.lt .cvk a:hover,.lt .cvso a:focus-visible,.lt .cvk a:focus-visible{border-color:var(--lime);color:var(--lime)}
+.lt .cvl h3 a.xl{text-decoration-color:#b9b6ae}.lt .cvl h3 a.xl:hover{text-decoration-color:var(--lime)}
+.lt .btn{background:var(--lime);color:#fff}.lt .cvl h3 span{color:var(--mute)}
+.lt :focus-visible{outline-color:var(--ink)}
