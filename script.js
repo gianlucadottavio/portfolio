@@ -21,7 +21,7 @@ if(!rm)requestAnimationFrame(draw)};
 lay();addEventListener('resize',()=>{lay();rm&&draw(performance.now())});
 document.addEventListener('visibilitychange',()=>{t0=performance.now()});
 requestAnimationFrame(draw)})();
-(()=>{const s=document.querySelectorAll('.stat');if(!s.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;s.forEach(e=>e.classList.add('pre'));const o=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('pre');o.unobserve(x.target)}}),{threshold:.3});s.forEach(e=>o.observe(e))})();
+(()=>{const s=document.querySelectorAll('.stat,.rv');if(!s.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;s.forEach(e=>e.classList.add('pre'));const o=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('pre');o.unobserve(x.target)}}),{threshold:.3});s.forEach(e=>o.observe(e))})();
 
 (()=>{const v=document.querySelectorAll('.grid video,.pd-gallery video');if(!v.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const o=new IntersectionObserver(es=>es.forEach(x=>{const e=x.target;if(x.isIntersecting){e.play().catch(()=>{})}else e.pause()}),{threshold:.35});v.forEach(e=>o.observe(e))})();
 
@@ -34,3 +34,5 @@ b.up=up;up();
 b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const on=v.muted;vs.forEach((x,i)=>{if(x!==v&&!x.muted){x.muted=true;bs[i].up()}});v.muted=!on;if(on&&v.paused)v.play().catch(()=>{});up()});
 new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting&&!v.muted){v.muted=true;up()}}),{threshold:.35}).observe(v);return b});
 document.addEventListener('langchange',()=>bs.forEach(b=>b.up()))})();
+
+(()=>{const v=document.querySelectorAll('.viz');if(!v.length)return;const o=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('on',x.isIntersecting)),{threshold:.1});v.forEach(e=>o.observe(e))})();

@@ -56,3 +56,94 @@
 .mcta.on{transform:none}
 @media(max-width:760px){.mcta{display:block}footer{padding-bottom:6rem}.navx{display:none}}
 .stat b u{text-decoration:none}
+
+/* ---- animated card illustrations ---- */
+.viz{aspect-ratio:400/240;border-radius:20px;background:radial-gradient(110% 80% at 50% 105%,rgba(255,96,0,.13),transparent 62%),#050505;border:1px solid #1d1d1d;overflow:hidden;margin-bottom:.4rem}
+.viz svg{display:block;width:100%;height:100%}
+.viz:not(.on) *{animation-play-state:paused!important}
+.viz *{animation-fill-mode:both}
+.viz .ln{fill:none;stroke:rgba(255,255,255,.3);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.viz .ac{stroke:var(--lime)}.viz .dim{stroke:rgba(255,255,255,.13)}.viz .fa{fill:rgba(255,96,0,.12)}.viz .fl0{fill:rgba(255,255,255,.025)}
+.viz .fo{fill:var(--lime)}.viz .fw{fill:rgba(255,255,255,.75)}.viz .fg{fill:rgba(255,255,255,.3)}.viz .fg2{fill:rgba(255,255,255,.17)}.viz .o5{opacity:.5}
+.viz .tx{fill:rgba(255,255,255,.4);font:500 10px var(--fb)}.viz .tx.ac2{fill:var(--lime)}.viz .tx.big{font-size:13px;fill:var(--lime)}
+.viz .wf{fill:rgba(255,255,255,.04)}
+.viz .fl{animation:vbob 5s ease-in-out infinite}
+@keyframes vbob{50%{transform:translateY(-7px)}}
+.viz .dash{stroke-dasharray:3 7;animation:vdash 14s linear infinite}.viz .dash.r{animation-direction:reverse}
+@keyframes vdash{to{stroke-dashoffset:-100}}
+.viz .pulse{transform-box:fill-box;transform-origin:center;animation:vpls 2.4s ease-out infinite}
+@keyframes vpls{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.7);opacity:0}}
+.viz .pulse2{transform-box:fill-box;transform-origin:center;animation:vpls2 2.4s ease-in-out infinite}
+@keyframes vpls2{50%{transform:scale(1.2)}}
+.viz .sw{animation:vsw 3s ease-in-out infinite}
+@keyframes vsw{0%,100%{transform:scale(1)}50%{transform:scale(1.5)}}
+.viz .flow{stroke-dasharray:2 9;animation:vflow 1.6s linear infinite}.viz .flow2{stroke-dasharray:3 8;animation:vflow 1.2s linear infinite}
+@keyframes vflow{to{stroke-dashoffset:-22}}
+.viz .sat .ln{animation:vsat 3.6s ease-in-out infinite;animation-delay:inherit}
+@keyframes vsat{0%,100%{stroke:rgba(255,255,255,.3)}50%{stroke:#FF6000;fill:rgba(255,96,0,.14)}}
+.viz .w2{animation:vwf 4s ease-in-out infinite}.viz .w3{animation:vwf 4s 1.3s ease-in-out infinite}
+@keyframes vwf{50%{stroke:#FF6000;fill:rgba(255,96,0,.2)}}
+.viz .knob{fill:rgba(255,255,255,.6);animation:vknob 6s ease-in-out infinite}
+@keyframes vknob{0%,22%{transform:translateX(0);fill:rgba(255,255,255,.6)}28%,88%{transform:translateX(36px);fill:#FF6000}94%,100%{transform:translateX(0);fill:rgba(255,255,255,.6)}}
+.viz .cur{fill:#fff;stroke:#000;stroke-width:1;animation:vcur 6s ease-in-out infinite}
+@keyframes vcur{0%{transform:translate(310px,36px)}18%,30%{transform:translate(117px,77px)}52%,66%{transform:translate(255px,172px)}88%,100%{transform:translate(310px,36px)}}
+.viz .rip{transform-box:fill-box;transform-origin:center;opacity:0}
+.viz .r1{animation:vr1 6s infinite}.viz .r2{animation:vr2 6s infinite}
+@keyframes vr1{0%,19%{opacity:0;transform:scale(.4)}20%{opacity:1}30%,100%{opacity:0;transform:scale(3.4)}}
+@keyframes vr2{0%,53%{opacity:0;transform:scale(.4)}54%{opacity:1}64%,100%{opacity:0;transform:scale(3.4)}}
+.viz .btnx{animation:vbtn 6s infinite}
+@keyframes vbtn{0%,53%{fill:rgba(255,96,0,0)}56%{fill:rgba(255,96,0,.5)}70%,100%{fill:rgba(255,96,0,.12)}}
+.viz .bar{transform-box:fill-box;transform-origin:left;animation:vbar 6s infinite}
+@keyframes vbar{0%,55%{transform:scaleX(.04)}80%,100%{transform:scaleX(1)}}
+.viz .line{transform-box:fill-box;transform-origin:left;animation:vline 6s infinite}
+@keyframes vline{0%{transform:scaleX(0)}14%,80%{transform:scaleX(1)}94%,100%{transform:scaleX(0)}}
+.viz .comp{transform-box:fill-box;transform-origin:center;animation:vcomp 6s infinite}
+@keyframes vcomp{0%,26%{opacity:0;transform:scale(.85)}36%,84%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.92)}}
+.viz .caret{animation:vblink 1s steps(2) infinite}
+@keyframes vblink{50%{opacity:0}}
+.viz .msg{animation:vmsg 7s infinite}
+.viz .m2{animation-delay:1.5s}.viz .m3{animation-delay:3s}
+@keyframes vmsg{0%{opacity:0;transform:translateY(10px)}8%,84%{opacity:1;transform:none}95%,100%{opacity:0}}
+.viz .dot{animation:vdot 1s ease-in-out infinite}.viz .d2{animation-delay:.15s}.viz .d3{animation-delay:.3s}
+@keyframes vdot{50%{transform:translateY(-4px)}}
+.viz .prog{stroke-dasharray:300;animation:vprog 7.5s linear infinite}
+@keyframes vprog{0%{stroke-dashoffset:300}80%,100%{stroke-dashoffset:0}}
+.viz .trav{animation:vtrav 7.5s linear infinite}
+@keyframes vtrav{0%{transform:translateX(0);opacity:1}80%{transform:translateX(300px);opacity:1}86%,100%{transform:translateX(300px);opacity:0}}
+.viz .nd,.viz .nd4,.viz .nd2{fill:#050505;stroke:rgba(255,255,255,.3);stroke-width:1.2;transform-box:fill-box;transform-origin:center}
+.viz .nd{animation:vnd 7.5s infinite}
+@keyframes vnd{0%{fill:#050505;stroke:rgba(255,255,255,.3)}3%,88%{fill:#FF6000;stroke:#FF6000}96%,100%{fill:#050505;stroke:rgba(255,255,255,.3)}}
+.viz .nd4{animation:vnd4 4s infinite}
+@keyframes vnd4{0%,8%{fill:#FF6000;stroke:#FF6000;transform:scale(1.6)}30%,100%{fill:#050505;stroke:rgba(255,255,255,.3);transform:scale(1)}}
+.viz .nd2{animation:vnd2 6s infinite}
+@keyframes vnd2{0%,8%{fill:#FF6000;stroke:#FF6000;transform:scale(1.6)}22%,100%{fill:#050505;stroke:rgba(255,255,255,.3);transform:scale(1)}}
+.viz .arc{stroke-dasharray:119 358.5;stroke-dashoffset:-238.7;transform-origin:200px 120px;animation:vrot 4s linear infinite}
+.viz .orb{transform-origin:200px 120px;animation:vrot 4s linear infinite}
+@keyframes vrot{to{transform:rotate(360deg)}}
+.viz .tick{stroke-dasharray:24;animation:vtick 7s infinite}
+@keyframes vtick{0%{stroke-dashoffset:24}5%,90%{stroke-dashoffset:0}98%,100%{stroke-dashoffset:24}}
+.viz .warn{animation:vwarn 7s infinite}
+@keyframes vwarn{0%{opacity:0}5%,90%{opacity:1}98%,100%{opacity:0}}
+.viz .scan{fill:rgba(255,96,0,.09);stroke:rgba(255,96,0,.45);stroke-width:1;animation:vscan 7s linear infinite}
+@keyframes vscan{0%{transform:translateY(0);opacity:1}71%{transform:translateY(136px);opacity:1}80%,100%{transform:translateY(136px);opacity:0}}
+
+.offers article .viz{margin-bottom:.6rem}
+.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1rem}
+.steps li{border-top:0;background:var(--card);border-radius:28px;padding:2rem;display:flex;flex-direction:column;gap:.6rem;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .4s}
+.steps li:hover{transform:translateY(-4px);background:var(--card2)}
+.steps li::before{display:none}
+.steps li .viz{margin-bottom:.8rem}
+
+/* about / editorial */
+.about{padding:clamp(4rem,10vw,8rem) 0}
+.about .wrap{display:grid;grid-template-columns:minmax(220px,380px) 1fr;gap:clamp(2rem,6vw,5.5rem);align-items:center}
+.about img{display:block;width:100%;height:auto}
+.about small{display:block;color:var(--lime);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1.2rem}
+.about p{font:300 clamp(1.5rem,3.1vw,2.7rem)/1.22 var(--fb);letter-spacing:-.035em}
+.about p em{color:var(--lime)}
+.rv{transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.pre{opacity:0;transform:translateY(40px)}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}.about img{max-width:280px}}
+
+/* logos under the hero CTAs */
+.hero2 .logos{margin-top:clamp(1.5rem,4vh,2.5rem)}
+.hero2 .track img{margin-right:2rem;height:auto}
