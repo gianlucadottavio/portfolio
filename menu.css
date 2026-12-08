@@ -8,13 +8,13 @@
 .mnav.on{opacity:1;visibility:visible}
 body.mopen{overflow:hidden}
 .mnav .mg{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2.5rem 3rem}
-.mnav h2{font:italic 400 1.4rem var(--fd);color:var(--lime);margin:0 0 .8rem;letter-spacing:0}
+.mnav h2{font:500 1.4rem var(--fd);color:var(--lime);margin:0 0 .8rem;letter-spacing:0}
 .mnav ul{list-style:none;padding:0;display:grid;gap:.15rem}
 .mnav a{display:block;text-decoration:none;font:300 clamp(1.8rem,5vw,3rem)/1.15 var(--fb);letter-spacing:-.04em;padding:.15rem 0;color:var(--ink);transition:color .2s,transform .25s}
 .mnav a:hover,.mnav a[aria-current]{color:var(--lime);transform:translateX(6px)}
 #cv .cvtop{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin:0 0 2.5rem;color:var(--mute)}
 .cvg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:start}
-.cvh2{font:italic 400 1.5rem var(--fd)!important;color:var(--lime);margin:0 0 1rem!important;letter-spacing:0!important}
+.cvh2{font:500 1.5rem var(--fd)!important;color:var(--lime);margin:0 0 1rem!important;letter-spacing:0!important}
 .cvg aside .cvh2:not(:first-child){margin-top:2.5rem!important}
 .cvl{list-style:none;padding:0;margin:0}
 .cvl>li{border-top:1px solid #222;padding:1.1rem 0}

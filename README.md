@@ -19,3 +19,11 @@ Sito statico (HTML/CSS/JS) pubblicato su Vercel. Ogni commit su `main` viene pub
 - `index.html` home, `portfolio.html` progetti, `cv.html` percorso e CV
 - `files/Gianluca-dOttavio-CV.pdf` CV scaricabile
 - `logos/` loghi clienti, `menu.js` menu, `i18n.js` cambio lingua IT/EN, `config.js` link prenotazione ed email
+
+
+## Progetti Product: pagina di dettaglio
+Ogni progetto di prodotto digitale ha una card nel portfolio con il tasto "Mostra dettagli" che porta a una pagina dedicata.
+1. Duplica `progetto-prodotto.html` e rinominala (es. `progetto-wayla.html`).
+2. Nella pagina cambia titolo, cliente, anno, ruolo, descrizione e le liste; sostituisci il logo (`logos/`, meglio WebP o SVG nero su trasparente: il sito lo inverte in bianco) e i blocchi `.ph` della galleria con `<img src='...' alt='...' loading='lazy'>` (immagini in WebP, max 1600 px di larghezza).
+3. In `portfolio.html` duplica una card `.card.pc`, cambia titolo e punta entrambi i link alla nuova pagina.
+4. Togli `<meta name='robots' content='noindex'>` dalla nuova pagina e aggiungila a `sitemap.xml`.

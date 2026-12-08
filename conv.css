@@ -8,7 +8,7 @@
 .intro{max-width:44rem;color:var(--mute);font-size:1.2rem;line-height:1.45;margin:-1.2rem 0 2.5rem}
 .pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}
 .pains article{border:1px solid #1f1f1f;border-radius:28px;padding:2rem;display:flex;flex-direction:column;gap:.8rem}
-.pains b{font:italic 400 1.6rem var(--fd);color:var(--lime)}
+.pains b{font:500 1.6rem var(--fd);color:var(--lime)}
 .pains h3{font:500 1.45rem/1.15 var(--fb);letter-spacing:-.03em}
 .pains p{color:var(--mute)}
 .offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1rem}
@@ -36,7 +36,7 @@
 .opts button:hover{border-color:var(--lime);transform:translateX(4px)}
 .qback{margin-top:1.2rem;background:none;border:0;color:var(--mute);font:inherit;cursor:pointer;padding:0}
 .qres small{color:var(--lime);letter-spacing:.04em;text-transform:uppercase;font-size:.85rem}
-.qres h3{font:400 clamp(2.4rem,7vw,4rem)/1 var(--fd);font-style:italic;color:var(--lime);margin:.4rem 0 .3rem}
+.qres h3{font:400 clamp(2.4rem,7vw,4rem)/1 var(--fd);color:var(--lime);margin:.4rem 0 .3rem}
 .qres .motto{font-size:1.2rem;margin-bottom:1rem}
 .qres p{color:var(--mute);margin-bottom:.8rem}
 .qres dl{display:grid;gap:.8rem;margin:1.4rem 0;padding:1.2rem 0;border-top:1px solid #222;border-bottom:1px solid #222}
