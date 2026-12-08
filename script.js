@@ -50,7 +50,7 @@ box.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.pre
 (()=>{const m=document.querySelector('main');if(!m)return;if(!m.id)m.id='main';if(document.querySelector('.skip'))return;const a=document.createElement('a');a.className='skip';a.href='#main';a.textContent=(window.LANG==='en'||document.documentElement.lang==='en')?'Skip to content':'Vai al contenuto';document.body.insertBefore(a,document.body.firstChild);document.addEventListener('langchange',()=>{a.textContent=window.LANG==='en'?'Skip to content':'Vai al contenuto'})})();
 
 /* About: split in lettere + reveal scrub con blur (stile Bending Spoons) */
-(()=>{const p=document.querySelector('.about .abt-txt p');if(!p)return;
+document.querySelectorAll('.about .abt-txt p').forEach(p=>{
 const src={it:p.innerHTML,en:p.dataset.en||p.innerHTML};
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let L=[],raf=0;
 const build=()=>{const t=document.createElement('div');t.innerHTML=src[window.LANG==='en'?'en':'it'];
@@ -64,7 +64,7 @@ const n=L.length,K=Math.max(14,n*.12),x=pr*(n+K);
 for(let i=0;i<n;i++){const t=Math.max(0,Math.min(1,(x-i)/K));const s=L[i].style;s.opacity=t.toFixed(3);s.filter=t>=1?'none':'blur('+((1-t)*14).toFixed(1)+'px)'}};
 const q=()=>{if(!raf)raf=requestAnimationFrame(upd)};
 if(rm){return}
-build();addEventListener('scroll',q,{passive:true});addEventListener('resize',q);document.addEventListener('langchange',build)})();
+build();addEventListener('scroll',q,{passive:true});addEventListener('resize',q);document.addEventListener('langchange',build)});
 
 /* è per te se…: spotlight col cursore + linea in ingresso */
 (()=>{document.querySelectorAll('#per-chi .pains article').forEach(a=>{a.addEventListener('pointermove',e=>{const r=a.getBoundingClientRect();a.style.setProperty('--mx',(e.clientX-r.left)+'px');a.style.setProperty('--my',(e.clientY-r.top)+'px')});a.tabIndex=0});
