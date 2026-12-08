@@ -263,3 +263,13 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .qmore:hover{color:var(--ink);border-color:var(--ink)}
 .qres .qcta{display:none}.qres.open .qcta{display:block;animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
 .qres .qcta .ctas{margin:.2rem 0 .6rem}.qres .qcta p{font-size:.95rem;margin-bottom:.4rem}
+
+/* Motion: mosaico stile Pinterest/bento con formati misti, ordine casuale */
+.grid.masonry{display:block;column-count:4;column-gap:1rem}
+.grid.masonry .card{break-inside:avoid;-webkit-column-break-inside:avoid;margin:0 0 1.1rem;display:inline-block;width:100%}
+.grid.masonry .card[hidden]{display:none}
+.grid.masonry .ph{border-radius:20px}
+.grid.masonry .card h3{font-size:1.05rem;margin-top:.6rem}
+.grid.masonry .card small{font-size:.85rem}
+@media(max-width:1100px){.grid.masonry{column-count:3}}
+@media(max-width:760px){.grid.masonry{column-count:2;column-gap:.7rem}.grid.masonry .card h3{font-size:.95rem}}

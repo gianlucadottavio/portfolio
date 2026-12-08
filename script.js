@@ -1,5 +1,5 @@
 const f=document.querySelectorAll('.filters button'),c=document.querySelectorAll('.card[data-cat]');
-const em=document.querySelector('.empty'),sel=b=>{f.forEach(x=>x.setAttribute('aria-pressed',x===b));let n=0;c.forEach(k=>{const h=!k.dataset.cat.includes(b.dataset.f);k.hidden=h;if(!h)n++});if(em)em.hidden=n>0};
+const em=document.querySelector('.empty'),sel=b=>{f.forEach(x=>x.setAttribute('aria-pressed',x===b));let n=0;c.forEach(k=>{const h=!k.dataset.cat.includes(b.dataset.f);k.hidden=h;if(!h)n++});if(em)em.hidden=n>0;const g=document.querySelector('.grid');if(g){const m=b.dataset.f==='motion';g.classList.toggle('masonry',m);if(m){const a=[...c].filter(k=>k.dataset.cat.includes('motion'));for(let i=a.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[a[i],a[r]]=[a[r],a[i]]}a.forEach(k=>g.appendChild(k))}}};
 f.forEach(b=>b.addEventListener('click',()=>sel(b)));if(f.length)sel(f[0]);
 document.querySelectorAll('.track').forEach(t=>[...t.children].forEach(c=>{const n=c.cloneNode(true);n.alt='';n.setAttribute('aria-hidden','true');t.appendChild(n)}));
 /* Carosello hero: le card stanno su un anello 3D visto dall'interno. Ogni card ruota sull'asse Y in base alla sua posizione sull'anello,
