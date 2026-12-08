@@ -28,3 +28,15 @@
 .pcar-nav button:hover:not(:disabled){border-color:var(--lime);color:var(--lime)}.pcar-nav button:disabled{opacity:.3;cursor:default}
 .pcar-count{color:var(--mute);font-size:.95rem;margin-left:.5rem;min-width:4ch}
 .pd-link{margin:2.5rem 0 2.5rem}
+
+/* article pages */
+.art{max-width:780px;margin:0 auto;padding:clamp(2rem,6vw,4rem) clamp(1.25rem,4vw,3rem) 3rem}
+.art .am2{color:var(--lime);margin:0}.art h1{font:300 clamp(2.1rem,5.2vw,3.8rem)/1.05 var(--fb);letter-spacing:-.045em;margin:.6rem 0 1.2rem}
+.art .note{color:var(--mute);font-size:.95rem;margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid #222}
+.abody h2{font:500 1.55rem/1.2 var(--fb);letter-spacing:-.03em;margin:2.6rem 0 .8rem}
+.abody p{font-size:1.15rem;line-height:1.65;color:#cfcfcf;margin:0 0 1rem}
+.abody ul{list-style:none;padding:0;display:grid;gap:.45rem;margin:0 0 1rem;color:#cfcfcf;font-size:1.1rem}
+.abody li{padding-left:1.4rem;position:relative}.abody li::before{content:'';position:absolute;left:0;top:.65em;width:.55rem;height:.55rem;border-radius:50%;background:var(--lime)}
+.abody .sig{color:var(--lime);font-weight:500;margin-top:2rem}
+.amore{margin-top:3.5rem;padding-top:2rem;border-top:1px solid #222}.amore h2{font:500 1.3rem var(--fb);margin-bottom:1rem}
+.amore ul{list-style:none;padding:0;display:grid;gap:.6rem}.amore a{color:var(--ink);text-decoration:none;border-bottom:1px solid #444}.amore a:hover{border-color:var(--lime)}

@@ -147,3 +147,22 @@
 /* logos under the hero CTAs */
 .hero2 .logos{margin-top:clamp(1.5rem,4vh,2.5rem)}
 .hero2 .track img{margin-right:2rem;height:auto}
+
+/* articles carousel */
+.arts{overflow:hidden}.arts .ctr{text-align:center;margin-left:auto;margin-right:auto}.arts h2.ctr{margin-bottom:1rem}.arts .intro.ctr{margin-bottom:2.5rem}
+.acar{--cw:min(82vw,900px);display:flex;gap:clamp(1rem,2vw,1.75rem);overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem calc(50% - var(--cw)/2);scrollbar-width:none;-webkit-overflow-scrolling:touch;outline:none}
+.acar::-webkit-scrollbar{display:none}
+.acard{flex:0 0 var(--cw);scroll-snap-align:center;aspect-ratio:16/10;border-radius:clamp(26px,3.6vw,46px);padding:clamp(1.4rem,3vw,2.6rem);display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;position:relative;overflow:hidden;transform:scale(.86);opacity:.45;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .55s}
+.acard.act{transform:none;opacity:1}
+.acard h3{font:600 clamp(1.7rem,4.3vw,3.8rem)/1.02 var(--fb);letter-spacing:-.05em;max-width:13em;position:relative;z-index:1;margin:0}
+.acard .ad{font-size:.95rem;position:relative;z-index:1}
+.acard .ab{display:flex;align-items:center;gap:1rem;position:relative;z-index:1}
+.acard .apill{padding:.6rem 1.3rem;border-radius:999px;font-weight:500;transition:transform .3s}
+.acard:hover .apill{transform:translateX(4px)}
+.acard::after{position:absolute;right:-.04em;bottom:-.2em;font:600 clamp(9rem,26vw,22rem)/1 var(--fb);letter-spacing:-.08em;pointer-events:none}
+.acard.a1{background:var(--lime);color:#000}.a1 .apill{background:#000;color:#fff}.a1::after{content:'#1';color:rgba(0,0,0,.14)}
+.acard.a2{background:#F4F4F2;color:#000}.a2 .apill{background:#000;color:#fff}.a2 h3{color:#000}.a2 .ad{color:var(--lime)}.a2::after{content:'M';color:rgba(255,96,0,.18)}
+.acard.a3{background:linear-gradient(160deg,#1c0b02,#050505 70%);color:#fff;border:1px solid #232323}.a3 .apill{background:#fff;color:#000}.a3 .ad{color:var(--lime)}.a3::after{content:'\03B8';color:rgba(255,96,0,.22)}
+.acar-nav{display:flex;justify-content:center;gap:.8rem;margin-top:1.5rem}
+.acar-nav button{width:48px;height:48px;border-radius:50%;border:1px solid #2a2a2a;background:none;color:var(--ink);font-size:1.2rem;cursor:pointer;transition:.2s}.acar-nav button:hover{background:#fff;color:#000}
+@media(max-width:700px){.acar{--cw:80vw}.acard{aspect-ratio:4/5}}
