@@ -80,3 +80,7 @@
 .fb-nav button{width:44px;height:44px;border-radius:50%;border:1px solid #333;background:transparent;color:#fff;font-size:1.1rem;cursor:pointer}.fb-nav button:hover,.fb-nav button:focus-visible{border-color:#FF6000;color:#FF6000}.fb-nav button:disabled{opacity:.3;cursor:default}
 .fb-count{min-width:76px;text-align:center;font-variant-numeric:tabular-nums;color:#aaa}
 .fb:fullscreen{background:#000;display:flex;flex-direction:column;justify-content:center;max-width:none;padding:1rem}.fb:fullscreen .fb-stage{border-radius:0;max-height:calc(100vh - 90px);aspect-ratio:auto;flex:1}
+.kor-top{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(1rem,2.5vw,2rem);align-items:center;margin-top:.5rem}
+.kor-top .kor-reel{max-width:none;margin:0;width:100%}.kor-top .fb{max-width:none;margin:0;width:100%}
+@media(max-width:800px){.kor-top{grid-template-columns:minmax(0,1fr)}.kor-top .kor-reel{max-width:300px;margin:0 auto}}
+.kor-top>*{min-width:0}
