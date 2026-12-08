@@ -233,3 +233,4 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .hero2 h1{max-width:11em;font-size:clamp(2.3rem,5.6vw,5.2rem)}
 .hero2 .logos{margin-top:clamp(3rem,9vh,5.5rem)}
 #metodo{border-radius:0;margin:0}
+@media(min-width:900px){.ig{--s:.95;gap:2rem}}@media(min-width:1500px){.ig{--s:1.05}}
