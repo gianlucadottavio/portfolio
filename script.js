@@ -65,3 +65,7 @@ for(let i=0;i<n;i++){const t=Math.max(0,Math.min(1,(x-i)/K));const s=L[i].style;
 const q=()=>{if(!raf)raf=requestAnimationFrame(upd)};
 if(rm){return}
 build();addEventListener('scroll',q,{passive:true});addEventListener('resize',q);document.addEventListener('langchange',build)})();
+
+/* è per te se…: spotlight col cursore + linea in ingresso */
+(()=>{document.querySelectorAll('#per-chi .pains article').forEach(a=>{a.addEventListener('pointermove',e=>{const r=a.getBoundingClientRect();a.style.setProperty('--mx',(e.clientX-r.left)+'px');a.style.setProperty('--my',(e.clientY-r.top)+'px')});a.tabIndex=0});
+if(!('IntersectionObserver'in window))return;const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.6});document.querySelectorAll('#per-chi .pains article').forEach(a=>io.observe(a))})();

@@ -190,3 +190,33 @@ nav a.pill{white-space:nowrap}
 .about .l{display:inline-block;will-change:opacity,filter}
 .about p.split .l{opacity:0;filter:blur(14px)}
 @media (prefers-reduced-motion:reduce){.about p.split .l{opacity:1!important;filter:none!important}}
+
+/* è per te se… : righe grandi, spotlight che segue il cursore, reveal a cascata */
+#per-chi .pains{display:flex;flex-direction:column;gap:0;border-top:1px solid #222}
+#per-chi .pains article{position:relative;display:grid;grid-template-columns:clamp(3rem,8vw,6rem) 1fr;grid-template-areas:'n h' 'n p';column-gap:1.5rem;row-gap:.5rem;align-items:start;border:0;border-bottom:1px solid #222;border-radius:0;padding:clamp(1.6rem,3.6vw,2.8rem) .5rem;overflow:hidden;isolation:isolate;transition:padding .5s cubic-bezier(.2,.8,.2,1)}
+#per-chi .pains article::before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,96,0,.16),transparent 65%);opacity:0;transition:opacity .4s}
+#per-chi .pains article:hover::before,#per-chi .pains article:focus-within::before{opacity:1}
+#per-chi .pains article::after{content:'';position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+#per-chi .pains article:hover::after,#per-chi .pains article.in::after{transform:scaleX(1)}
+#per-chi .pains b{grid-area:n;font:300 clamp(2rem,5vw,3.6rem)/1 var(--fb);letter-spacing:-.05em;color:#3a3a3a;transition:color .4s,transform .5s cubic-bezier(.2,.8,.2,1)}
+#per-chi .pains article:hover b{color:var(--lime);transform:translateX(6px)}
+#per-chi .pains h3{grid-area:h;font:400 clamp(1.4rem,3.2vw,2.5rem)/1.1 var(--fb);letter-spacing:-.04em;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+#per-chi .pains article:hover h3{transform:translateX(10px)}
+#per-chi .pains p{grid-area:p;max-width:36em;transition:transform .5s cubic-bezier(.2,.8,.2,1),color .4s}
+#per-chi .pains article:hover p{transform:translateX(10px);color:var(--ink)}
+@media (hover:hover) and (min-width:760px){#per-chi .pains p{max-height:0;opacity:0;transition:max-height .5s cubic-bezier(.2,.8,.2,1),opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1),color .4s}#per-chi .pains article:hover p,#per-chi .pains article:focus-within p{max-height:6em;opacity:1}}
+#per-chi .pains article:nth-child(2).rv{transition-delay:.1s}#per-chi .pains article:nth-child(3).rv{transition-delay:.2s}
+
+/* metodi in light mode */
+#metodo{background:#F2F1EC;color:#0B0B0C;--ink:#0B0B0C;--mute:#5d5f66;--card:#fff;--card2:#fff;border-radius:clamp(24px,4vw,56px);margin:clamp(1rem,3vw,3rem) clamp(.5rem,1.5vw,1.5rem);padding-top:clamp(3rem,7vw,6rem);padding-bottom:clamp(3rem,7vw,6rem)}
+#metodo h2,#metodo .steps h3{color:#0B0B0C}
+#metodo .intro,#metodo .steps p{color:#5d5f66}
+#metodo .steps li{background:#fff;border:1px solid #e4e2da;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+#metodo .steps li:hover{background:#fff;box-shadow:0 18px 40px -22px rgba(0,0,0,.25)}
+#metodo .viz{background:radial-gradient(90% 70% at 50% 100%,rgba(255,96,0,.1),transparent 70%)}
+#metodo .viz .ln{stroke:rgba(0,0,0,.4)}#metodo .viz .ac{stroke:var(--lime)}#metodo .viz .dim{stroke:rgba(0,0,0,.14)}
+#metodo .viz .fl0{fill:rgba(0,0,0,.03)}#metodo .viz .fw{fill:rgba(0,0,0,.72)}#metodo .viz .fg{fill:rgba(0,0,0,.3)}#metodo .viz .fg2{fill:rgba(0,0,0,.14)}#metodo .viz .fo{fill:var(--lime)}
+#metodo .viz .tx{fill:rgba(0,0,0,.45)}#metodo .viz .tx.ac2,#metodo .viz .tx.big{fill:var(--lime)}
+#metodo .viz .wf{fill:rgba(0,0,0,.04)}#metodo .viz .nd,#metodo .viz .nd4,#metodo .viz .nd2{fill:#fff;stroke:rgba(0,0,0,.35)}
+#metodo .viz .knob{fill:rgba(0,0,0,.6)}#metodo .viz .cur{fill:#000;stroke:#fff}
+#per-chi .pains p{font-size:clamp(1rem,1.5vw,1.2rem)}
