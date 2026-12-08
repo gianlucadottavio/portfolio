@@ -48,3 +48,20 @@ box.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.pre
 })();
 
 (()=>{const m=document.querySelector('main');if(!m)return;if(!m.id)m.id='main';if(document.querySelector('.skip'))return;const a=document.createElement('a');a.className='skip';a.href='#main';a.textContent=(window.LANG==='en'||document.documentElement.lang==='en')?'Skip to content':'Vai al contenuto';document.body.insertBefore(a,document.body.firstChild);document.addEventListener('langchange',()=>{a.textContent=window.LANG==='en'?'Skip to content':'Vai al contenuto'})})();
+
+/* About: split in lettere + reveal scrub con blur (stile Bending Spoons) */
+(()=>{const p=document.querySelector('.about .abt-txt p');if(!p)return;
+const src={it:p.innerHTML,en:p.dataset.en||p.innerHTML};
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let L=[],raf=0;
+const build=()=>{const t=document.createElement('div');t.innerHTML=src[window.LANG==='en'?'en':'it'];
+const walk=(n,out)=>{n.childNodes.forEach(c=>{if(c.nodeType===3){c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){out.appendChild(document.createTextNode(' '));return}
+const ws=document.createElement('span');ws.className='w';[...w].forEach(ch=>{const l=document.createElement('span');l.className='l';l.textContent=ch;l.setAttribute('aria-hidden','true');ws.appendChild(l)});out.appendChild(ws)})}
+else if(c.nodeType===1){const e=c.cloneNode(false);walk(c,e);out.appendChild(e)}})};
+const f=document.createDocumentFragment();walk(t,f);const label=t.textContent;p.textContent='';p.appendChild(f);p.setAttribute('aria-label',label);p.classList.add('split');L=[...p.querySelectorAll('.l')];upd()};
+const upd=()=>{raf=0;if(!L.length)return;const vh=innerHeight,r=p.getBoundingClientRect();
+const a=vh*.92,b=vh*.4;let pr=(a-r.top)/((a-b)+r.height);pr=Math.max(0,Math.min(1,pr));
+const n=L.length,K=Math.max(14,n*.12),x=pr*(n+K);
+for(let i=0;i<n;i++){const t=Math.max(0,Math.min(1,(x-i)/K));const s=L[i].style;s.opacity=t.toFixed(3);s.filter=t>=1?'none':'blur('+((1-t)*14).toFixed(1)+'px)'}};
+const q=()=>{if(!raf)raf=requestAnimationFrame(upd)};
+if(rm){return}
+build();addEventListener('scroll',q,{passive:true});addEventListener('resize',q);document.addEventListener('langchange',build)})();

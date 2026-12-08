@@ -184,3 +184,9 @@ nav a.pill{white-space:nowrap}
 @media(max-width:700px){nav a.pill{padding:.55rem 1rem;font-size:.95rem}.logo{font-size:1.15rem}}
 @media(pointer:coarse){.lang button{min-height:44px;min-width:46px}nav a:not(.pill){padding:.8rem .5rem}.more a,footer a{padding:.8rem .3rem}}
 @media(max-width:700px){nav{gap:.5rem}.lang button{min-width:34px;min-height:34px}.bar{gap:.6rem}}
+
+/* testo About: rivelazione lettera per lettera con blur, guidata dallo scroll */
+.about .w{display:inline-block;white-space:nowrap}
+.about .l{display:inline-block;will-change:opacity,filter}
+.about p.split .l{opacity:0;filter:blur(14px)}
+@media (prefers-reduced-motion:reduce){.about p.split .l{opacity:1!important;filter:none!important}}
