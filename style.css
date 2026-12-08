@@ -7,3 +7,5 @@
 .ph{position:relative}.snd{position:absolute;right:.7rem;bottom:.7rem;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:background .2s,transform .2s}.snd:hover{background:rgba(0,0,0,.8);transform:scale(1.06)}.snd[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#000}
 
 .ph.p{aspect-ratio:4/5}.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}.card:hover .ph img{transform:scale(1.04)}
+
+.hc:has(video[poster*='kor-reel']){aspect-ratio:9/16}.hc:has(video[poster*='our-way-to-wish-hero']){aspect-ratio:16/9}
