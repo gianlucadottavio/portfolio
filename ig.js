@@ -24,7 +24,7 @@ el.style.width=W+'px';el.style.height=W*r+'px';
 const f=document.createElement('iframe');
 f.src='https://www.instagram.com/'+m[1]+'/'+m[2]+'/embed/';
 f.loading='lazy';f.title='Instagram '+m[1]+' '+m[2];f.setAttribute('scrolling','no');f.setAttribute('frameborder','0');f.allowTransparency=true;
-el.appendChild(f);w.appendChild(el);const c={el,f,reel,r,H:0};cards.push(c);place(c)});
+el.appendChild(f);const ph=document.createElement('div');ph.className='phone';ph.innerHTML='<i class="di"></i><i class="hb"></i>';const sc=document.createElement('div');sc.className='scr';sc.appendChild(el);ph.insertBefore(sc,ph.firstChild);w.appendChild(ph);const c={el,f,reel,r,H:0};cards.push(c);place(c)});
 addEventListener('message',e=>{if(e.origin!=='https://www.instagram.com')return;
 try{const d=typeof e.data==='string'?JSON.parse(e.data):e.data;
 if(d&&d.type==='MEASURE'&&d.details&&d.details.height){const c=cards.find(x=>x.f.contentWindow===e.source);if(!c)return;c.H=d.details.height;
