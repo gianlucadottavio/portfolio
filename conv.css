@@ -253,3 +253,4 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .sc:hover .sc-g img{transform:scale(1.03)}
 @media(max-width:900px){.scs{grid-template-columns:1fr}.sc{max-width:480px}}
 .sc-g img{height:auto!important}
+@media(min-width:760px){.offers{grid-template-columns:repeat(2,1fr);gap:1.25rem}.offers article{padding:2.4rem}.viz{margin:-2.4rem -2.4rem .2rem}.offers h3{font-size:2.1rem}.offers p{font-size:1.1rem}}
