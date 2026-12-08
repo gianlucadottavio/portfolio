@@ -88,7 +88,7 @@ const open=card=>{if(!box)build();g.querySelectorAll('video').forEach(x=>x.pause
 cap.textContent=(card.querySelector('h3')||{}).textContent||'';closeB.setAttribute('aria-label',en()?'Close':'Chiudi');pb.setAttribute('aria-label',en()?'Previous':'Precedente');nb.setAttribute('aria-label',en()?'Next':'Successiva');
 const v=card.querySelector('video');
 if(v){car.hidden=true;vid.hidden=false;vid.poster=v.poster;vid.src=v.querySelector('source').src;box.hidden=false;document.documentElement.classList.add('lbx-open');closeB.focus();vid.play().catch(()=>{})}
-else{const n=+card.dataset.n,pre=card.dataset.slides;vid.hidden=true;car.hidden=false;trk.textContent='';
+else{const n=+card.dataset.n,pre=card.dataset.slides;vid.hidden=true;car.hidden=false;car.classList.toggle('one',n<2);trk.textContent='';
 for(let i=1;i<=n;i++){const im=new Image();im.src=pre+String(i).padStart(2,'0')+'.webp';im.alt=cap.textContent+' '+i;im.decoding='async';if(i>2)im.loading='lazy';trk.appendChild(im)}
 trk.scrollLeft=0;box.up();box.hidden=false;document.documentElement.classList.add('lbx-open');nb.focus()}
 last=card.querySelector('.ph')};
