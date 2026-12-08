@@ -27,8 +27,8 @@ const UI={it:{q:'Domanda',of:'di',back:'← Indietro',start:'Inizia il test',res
 en:{q:'Question',of:'of',back:'← Back',start:'Start the quiz',res:'Your main archetype',sec:'Secondary archetype',ex:'Brands with the same archetype',vis:'Visual direction to start from',cta:'Let’s turn it into a brand',share:'Share your result',copied:'Copied! Paste it anywhere',again:'Retake the quiz',note:'This is the starting point. On a call I show you how it becomes logo, colors, type and tone of voice.'}};
 let step=-1,ans=[];const L=()=>window.LANG==='en'?'en':'it';
 const book=()=>{const S=window.SITE||{};return S.BOOKING||('https://ig.me/m/'+(S.IG||'gianlucadottavio'))};
-const render=()=>{const l=L(),u=UI[l];
-if(step<0){root.innerHTML=`<div class='qstart' style='text-align:center;padding:3rem 0'><button class='btn' type='button' data-a='start'>${u.start}</button></div>`;return}
+const render=()=>{const l=L(),u=UI[l];root.classList.toggle('idle',step<0);
+if(step<0){root.innerHTML=`<div class='qstart' style='text-align:center;padding:.5rem 0'><button class='btn' type='button' data-a='start'>${u.start}</button></div>`;return}
 if(step<Q.length){const q=Q[step];root.innerHTML=`<div class='qbar'><i style='width:${step/Q.length*100}%'></i></div><span class='qn'>${u.q} ${step+1} ${u.of} ${Q.length}</span><h3>${q[l]}</h3><div class='opts'>${q.o.map((o,i)=>`<button type='button' data-o='${i}'>${l==='en'?o[1]:o[0]}</button>`).join('')}</div>${step?`<button class='qback' type='button' data-a='back'>${u.back}</button>`:''}`;return}
 const sc={};ans.forEach((a,i)=>{const w=Q[i].o[a][2];for(const k in w)sc[k]=(sc[k]||0)+w[k]});
 const order=Object.keys(A).sort((x,y)=>(sc[y]||0)-(sc[x]||0));const r=A[order[0]],s=A[order[1]];

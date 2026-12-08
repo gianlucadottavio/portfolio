@@ -40,3 +40,5 @@
 .abody .sig{color:var(--lime);font-weight:500;margin-top:2rem}
 .amore{margin-top:3.5rem;padding-top:2rem;border-top:1px solid #222}.amore h2{font:500 1.3rem var(--fb);margin-bottom:1rem}
 .amore ul{list-style:none;padding:0;display:grid;gap:.6rem}.amore a{color:var(--ink);text-decoration:none;border-bottom:1px solid #444}.amore a:hover{border-color:var(--lime)}
+
+.art .cover,.abody figure{margin:2rem 0}.art .cover{margin:0 0 1.5rem}.art figure img{display:block;width:100%;height:auto;border-radius:18px}
