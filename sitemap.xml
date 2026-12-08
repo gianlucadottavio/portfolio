@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://www.gianlucadottavio.com/</loc></url>
-<url><loc>https://www.gianlucadottavio.com/portfolio.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/cv.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-mobilize.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-lamborghini.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-ciaodott-brand.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-cactus-brand.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-rulen-brand.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-kor-brand.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-textyess-sito.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-zone.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/progetto-ciaodott-sito.html</loc></url>
-<url><loc>https://www.gianlucadottavio.com/articolo-product-hunt.html</loc></url><url><loc>https://www.gianlucadottavio.com/articolo-munari-design-method.html</loc></url><url><loc>https://www.gianlucadottavio.com/articolo-nuovo-theta-brand.html</loc></url><url><loc>https://www.gianlucadottavio.com/articolo-tiktok-140k.html</loc></url></urlset>
+<url><loc>https://www.gianlucadottavio.com/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+<url><loc>https://www.gianlucadottavio.com/portfolio.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.gianlucadottavio.com/cv.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-cactus-brand.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-ciaodott-brand.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-ciaodott-sito.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-kor-brand.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-lamborghini.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-mobilize.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-rulen-brand.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-textyess-sito.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/progetto-zone.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.gianlucadottavio.com/articolo-munari-design-method.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.gianlucadottavio.com/articolo-nuovo-theta-brand.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.gianlucadottavio.com/articolo-product-hunt.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.gianlucadottavio.com/articolo-tiktok-140k.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+</urlset>

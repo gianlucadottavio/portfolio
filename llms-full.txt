@@ -1,0 +1,857 @@
+# Gianluca d'Ottavio: portfolio, CV and services (full text)
+
+> Full-text export of https://www.gianlucadottavio.com for AI assistants and search engines. English where the site provides it (the site is bilingual, Italian by default).
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/
+
+# All you need is a full stack designer
+
+Brand, interaction and product designer, ex-founder and Interaction Design lecturer at IED.
+
+Hi, I’m Gianluca d’Ottavio. I’m a designer working on brand, interaction and digital product design. My goal is to create digital products of the future.
+
+Former co-founder of a tech startup (SaaS) that reached 300,000 users worldwide, so I know what it takes to build and launch a product from scratch, with fast timelines and high quality. I work with founders and companies from brand strategy to design, art direction and final production.
+
+## How I can help you
+
+### Brand identity
+
+From your archetype to tone of voice and visual identity: logo, colors, type and guidelines ready to use.
+- Founder workshop and brand archetype
+- Tone of voice and key messages
+- Logo, palette, typography, guidelines
+
+### Digital product
+
+UI, UX and service design for apps, platforms and sites that explain themselves and convert.
+- Analysis of flows and pain points
+- Prototype and interface
+- Design system and handoff
+
+### Interaction & spec-driven design
+
+Interfaces that guide people without making them think, built from clear specs that designers, developers and AI tools follow without ambiguity.
+- Heuristic evaluation (Nielsen) and usability tests
+- User flows and interactive prototypes
+- Specs, components and design tokens ready for dev and AI
+
+### 1:1 consulting
+
+On design or on your startup: unblock a project, review an interface, choose positioning and priorities.
+- Review of brand, site or app
+- Advice from an ex-founder
+- Written action plan
+
+Plus: motion design and visual design for social, ads and launches, to give your brand rhythm.
+
+## My methods
+
+I don’t work on taste alone. I choose the method that fits the problem, so every decision has a reason you can explain to your team and your investors.
+- Metodo progettuale di Bruno Munari Definire il problema, scomporlo, raccogliere dati, sperimentare, prototipare e verificare. Un percorso chiaro dalla domanda alla soluzione.
+- Metodo Agile Cicli brevi, rilasci anticipati e feedback continuo: vedi i progressi ogni settimana e puoi cambiare rotta prima che costi troppo.
+- 12 archetipi di Jung Per il brand design: dall’archetipo nascono tono di voce, identità e le scelte che rendono il brand coerente.
+- Euristiche di Nielsen Per l’interaction design: 10 principi di usabilità per valutare un’interfaccia e trovare i problemi prima degli utenti.
+
+## Which archetype is your brand?
+
+6 questions, the same ones I ask founders at the start of every project. At the end you get the archetype and the visual direction to start from.
+
+## Is this for you?
+
+### Your brand looks like everyone else’s
+
+Logo, colors and tone don’t say who you are, so customers compare you on price.
+
+### Your product is good, but hard to grasp
+
+People land on the site or the app and leave before understanding what it does for them.
+
+### You must launch fast, without redoing it all in 6 months
+
+You need solid foundations now, built by someone who has been a founder too.
+
+## Featured projects
+
+### Lamborghini
+
+### Mobilize - Renault Group
+
+### LEC Kcal · Tango
+
+### Organics by Red Bull · Bitter Lemon
+
+Tutti i progetti
+
+## Follow my work
+
+Projects on Behance, thoughts and reels on Instagram, ideas on LinkedIn.
+
+### Instagram
+
+### LinkedIn
+
+### Behance
+
+## From my blog
+
+What I learned founding, rebranding and launching a startup.
+
+## Frequently asked questions
+
+### What happens in the free call?
+
+We talk about your project, your goals and your timing. You leave with a clear idea of what to do first, whether or not we work together.
+
+### Who do you work with?
+
+Mainly with founders of startups and brands that are launching or need to reposition. I also work with companies and agencies.
+
+### How much does a project cost?
+
+It depends on scope and deliverables. After the call you receive a written quote with phases, timing and what is included.
+
+### Is a rebrand just a new logo?
+
+No. A rebrand is a strategic repositioning: it changes how people perceive and choose you. The logo is the visible part.
+
+### What do I get at the end?
+
+Tidy, ready-to-use files and guidelines, so you and your team can use the brand without me.
+
+## Have a project in mind? Let’s talk.
+
+A free call, with no commitment. You tell me where you are, I tell you what I would do first.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/cv.html
+
+# Curriculum of Gianluca d'Ottavio (full stack designer, Rome)
+
+## Experience
+- Eleventh, partner (remote, Nov 2025 – today): digital design, product, UX/UI, visual and brand design. Eleventh is the agency for PR & comms, brand, digital design and startup strategy.
+- Fluid (Gianluca d'Ottavio), freelance designer (remote, Jan 2018 – today): interaction design, product, UX/UI, visual, brand.
+- We Meet Brands, freelance UX/UI designer (Rome, Oct 2025 – today).
+- TextYess, consultant, product and brand designer (remote, Jun 2025 – Jan 2026).
+- Sketchin, consultant, interaction and service designer (Rome, Nov 2023 – Aug 2026): projects for Mobilize (customer space), Cornerstone, Merlin and Lamborghini Automobili. User research, data and heuristic analysis, interaction design, service design, experience and design strategy, customer journey design and strategic email marketing flows.
+- Teta (Onda Teta srl), co-founder, CMO and Head of design (Rome, NYC, Berlin, May 2020 – Nov 2023): no-code app builder. Global launch with 300,000+ users in 160 countries; community of 13K members on Discord; 30M+ views on TikTok in one year; pre-seed round of 600K+ with Exor Ventures as lead investor; product pivot, new brand and visual identity, B2B marketing strategy, growth strategies.
+- IED Roma, lecturer in interaction and visual design (Rome, Oct 2021 – today): Media design (bachelor), UI&AI and Graphic (master), Figma, branding and Adobe Illustrator; thesis advisor 2023 and 2024.
+- Handfactory, motion and brand designer (Rome, Milan, Sep 2023): projects for LEC by Charles Leclerc and Red Bull Italia.
+- Melazero, motion designer (Rome, Sep–Dec 2022): Accredia rebrand.
+- Parco Archeologico del Colosseo, media and visual designer (Rome, Jun 2021 – Jan 2022).
+- United Nations WFP, media, UX and UI designer (Rome, Oct 2020 – Oct 2021).
+- Uerre & Co. srl, visual designer (Campobasso, 2020).
+- AG Master Dance dance school, designer (Campobasso, Aug 2017 – Jun 2025): cross-platform, ATL and BTL campaigns.
+
+## Education
+- Y Combinator Startup School (remote, 2022–23).
+- IED Istituto Europeo di Design, Rome (2017–2020): bachelor's degree in Media design, 110/110 cum laude; corporate thesis for the Parco Archeologico del Colosseo.
+- Liceo scientifico A. Romita, Campobasso (2011–2017).
+- DELE B1 Spanish, Instituto Cervantes (2011).
+
+## Awards and honors
+- #1 Product of the Day on Product Hunt (Teta; #1 design tool and #3 dev tool of the week).
+- Top 10 Italian startups 2022 (Startitup, Teta).
+- IED Design Awards 2020, winner (media design thesis for the Parco Archeologico del Colosseo).
+- HubArt Matera 2018, winner (Rai Com, Frisk AR app: UI and branding).
+
+## Languages and tools
+- Italian (native), Spanish (B1), English (B2, working towards C1).
+- Tools: Midjourney, Kling AI, Topaz, Magnific, Figma, Framer, Illustrator, Photoshop, After Effects, InDesign, Notion, Sketch, TD099, Cinema 4D, Arena, DaVinci Resolve, Favro, Zapier, ViralLoops, Keynote, Slack, PowerPoint, Slido, Google Workspace, Octopus, Microsoft 365, Amplitude, GA4.
+
+## Mentoring and side projects
+- BNL (BNP Paribas) and Rai, design and marketing mentor, LVenture SmartLab (Rome, 2022).
+- StartupGrind X CB, volunteer speaker and organizer for the Campobasso chapter (Jan 2024 – today).
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/portfolio.html
+
+# portfolio'>Il mio portfolio
+
+New visual design projects coming soon.
+
+### LEC · Why resist?
+
+### LEC Kcal · Choco
+
+### LEC Kcal · Pistachio
+
+### LEC Kcal · Salty
+
+### LEC Kcal · Tango
+
+### LEC Kcal · Vanillove
+
+### Organics by Red Bull · Ginger Beer
+
+### Organics by Red Bull · Tonic Water Disco
+
+### Organics by Red Bull · Tonic Water Glow
+
+### Organics by Red Bull · Tonic Water Speakers
+
+### Organics by Red Bull · Bitter Lemon
+
+### Organics by Red Bull · Bitter Lemon Natura
+
+### Organics by Red Bull · Black Orange
+
+### Our way to wish you something nice
+
+### Closing title
+
+### Edenred Italia
+
+### Movesion x Inter FC
+
+### Logo Animation DK
+
+### Logo Animation Accredia
+
+### Logo Animation Handfactory
+
+### Teta · Beta launch
+
+### Qura · Paid ads
+
+### Master Dance Academy
+
+### KOR
+
+### Qura · Paid ads
+
+### KOR · Brand world
+
+### Qura · AI visuals for paid ads
+
+### Il Diavolo dei Misteri
+
+### Logo selection
+
+### The fonts I use the most
+
+### Master Dance Academy · Coming soon
+
+### Master Dance Academy · Logo
+
+### TextYess · Ad
+
+### KOR · Athletic rituals
+
+### KOR · Presence before power
+
+### MINI · Vision Urbanaut
+
+### CiaoDott · Brand identity
+
+### CiaoDott Rebrand
+
+### Cactus Media Rebrand
+
+### KOR Brand Identity
+
+### Rulen Rebrand
+
+### Lamborghini
+
+### Mobilize - Renault Group
+
+### TextYess Website
+
+### Z_One Website
+
+### CiaoDott Website
+
+## Clienti
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-cactus-brand.html
+
+← Tutti i progetti
+
+# Media'>Cactus Media
+
+**Client**: Cactus Media
+
+**Category**: Brand design
+
+**Year**: 2026
+
+**Role**: Brand designer with Handfactory
+
+## What we did
+
+Before and after: a new logo and a new brand for Cactus Media, a digital and tech agency. The project starts from the old logotype and rebuilds the identity with a sharper mark, a bold palette and a typeface with character.
+
+The work was done together with Handfactory, who also built the new website.
+
+Vedi come è stato applicato il brand ↗
+- Logo design: from before to after
+- Palette, typography and patterns
+- Applications: signage, social, merchandising
+
+Original post on Instagram: view the post.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-ciaodott-brand.html
+
+← Tutti i progetti
+
+# rebrand'>CiaoDott Rebrand
+
+**Client**: CiaoDott
+
+**Category**: Brand design
+
+**Year**: 2026
+
+**Role**: Brand designer with Eleventh
+
+## What we did
+
+CiaoDott answers patients with specialised voice AI assistants. It is a startup that has just raised €1.5M and wants to improve patients’ experience with medical centres, dental and eye clinics, helping professionals who lose appointments to unanswered calls and busy lines.
+
+The rebrand holds together a human and a tech side, thanks to two archetypes: the Magician and the Caregiver. Every element of the visual system expresses the essence of the brand: human, smart, easy to use.
+- Brand personality, tone of voice and key messages
+- Logo, palette, typography and visual system
+- Assets supporting the product and communication
+
+Original post on Instagram: view the post.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-ciaodott-sito.html
+
+← Tutti i progetti
+
+# website'>CiaoDott Website
+
+**Client**: CiaoDott
+
+**Category**: Digital product
+
+**Year**: 2026
+
+**Role**: Product and UI designer with Eleventh
+
+## What we did
+
+Redesign of the website homepage, with Webflow. The site had a clear, tidy base but lacked character and interactions. After the total rebrand it was the website’s turn, to be ready for the March 17 PR launch.
+
+Goal: make it more “tech” starting from the company’s AI technology, staying on Webflow to manage SEO and GEO with a plugin and creating content that explains the features. Deadline: 10 days.
+- Homepage redesign
+- Interactions and animations that explain the features
+- Webflow with SEO and GEO plugin
+
+Vedi la versione late 2026 su ciaodott.com ↗
+
+Original post on Instagram: view the post.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-kor-brand.html
+
+← Tutti i progetti
+
+# brand identity'>KOR Brand Identity
+
+**Client**: KOR
+
+**Category**: Brand design
+
+**Year**: 2026
+
+**Role**: Brand designer with Eleventh
+
+## What we did
+
+KOR is an intentional movement studio. With Eleventh we designed an identity built on five values, Presence, Intention, Precision, Consistency and Quiet Strength: a mark with a refined, calm character, a warm earthy palette lifted by a single acid accent, and a typographic system that stays consistent across print and digital.
+- Logo and mark: extended, vertical and monogram versions
+- Colour palette and 60/30/10 usage rule
+- Typographic system with Fraunces and Archivo
+- Icon, favicon and layout examples
+
+Original reel on Instagram: watch the reel.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-lamborghini.html
+
+← Tutti i progetti
+
+# website UX'>Lamborghini UX del sito
+
+**Client**: Lamborghini
+
+**Category**: Digital product
+
+**Year**: 2023–2024
+
+**Role**: Interaction and service designer
+
+## What I did
+
+This project is under NDA , so I will only tell what I took care of during my time on it.
+- 01 Analisi euristica Analisi euristica di tutto il sito web lamborghini.com.
+- 02 Ricerca e benchmark Ricerca e benchmark sull’innovazione e sull’interazione dei siti dei competitor e dei comparable nel mondo dell’automotive, delle supercar e del lusso.
+- 03 Accessibilità Analisi e report sull’accessibilità del sito e possibili scenari di miglioramento con l’utilizzo delle WCAG.
+- 04 Comunicazione interna Analisi e riprogettazione di campagne di comunicazione interna.
+
+Work screenshots from Figma, blurred because of the NDA.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-mobilize.html
+
+← Tutti i progetti
+
+# - Renault Group'>Mobilize - Renault Group
+
+**Client**: Mobilize Financial Services
+
+**Category**: Digital product
+
+**Year**: 2025
+
+**Role**: Interaction and service designer at Sketchin
+
+## What we did
+
+A redesigned Customer Space, made smarter. With Mobilize Financial Services, we turned a simple service area into a key point of connection between people and their mobility needs.
+
+From research to design, we built a more intuitive, autonomous and scalable experience, ready to grow with new products and work seamlessly across every channel. A tool for connection, not just control.
+- Research and analysis of flows and pain points
+- Interface design for web and mobile
+- Scalable design system and components
+
+Project made with Sketchin. Text and images by Sketchin, from their original post on Instagram: view the post.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-rulen-brand.html
+
+← Tutti i progetti
+
+# rebrand'>Rulen Rebrand
+
+**Client**: Rulen (ex LexSA)
+
+**Category**: Brand design
+
+**Year**: 2026
+
+**Role**: Brand designer with Eleventh
+
+## What we did
+
+When the founders came to us they had an evolving product but an identity that no longer told its story. We took part in the renaming, LexSA is now called Rulen, and rebuilt the brand from scratch, holding together two sides: the expertise of people who do tax every day and the modernity of a tech company bringing AI into tax professionals’ work.
+
+After the brand we also handled the launch of the round announcement: €1.8M raised, picked up by Il Sole 24 Ore, Forbes Italia, la Repubblica, Corriere, La Stampa and others.
+- Positioning and brand statements
+- Tone of voice and brand archetypes
+- Logo and mark, palette and typographic system
+- Website redesign
+
+Original post on Instagram: view the post.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-textyess-sito.html
+
+← Tutti i progetti
+
+# website'>TextYess Website
+
+**Client**: TextYess
+
+**Category**: Digital product
+
+**Year**: 2026
+
+**Role**: Product and UI designer
+
+## What we did
+
+From the need for a new style to the autonomous management of the site, with a very tight deadline: 15 days. The site was redesigned from scratch to make it more intuitive and aligned with the company’s new AI products.
+
+It was built and published in Framer and is now managed autonomously by the marketing team, thanks to an easy-to-use CMS.
+- Website redesign from scratch
+- Custom visuals and feature animations
+- Custom Framer components, editable by the team
+
+Vedi la versione late 2026 su textyess.com ↗
+
+Original post on Instagram: view the post.
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/progetto-zone.html
+
+← Tutti i progetti
+
+# website'>Z_One Website
+
+**Client**: Z_One
+
+**Category**: Digital product
+
+**Year**: 2026
+
+**Role**: UX/UI designer
+
+Live site: you can scroll and navigate it right here.
+
+## What we did
+
+I designed the site from the brand guidelines provided by the client, aiming to be as consistent as possible with the brand and with what the client asked for.
+
+Work in progress: this is the first release of the site.
+
+Vedi il sito su z-one.vc ↗
+
+## Like what you see? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/articolo-munari-design-method.html
+
+← Tutti gli articoli
+
+1 giu 2022 · Design method · Theta
+
+# Innovation and Design Inspired by Bruno Munari | Part 2
+
+Written in English for the Theta blog, the startup I co-founded.
+
+Bruno Munari (1907-1998) was an influential Italian artist, designer, and author known for his innovative and multidisciplinary approach to design. He merged art and technology, emphasizing simplicity, functionality, and user involvement. Munari’s work played a significant role in shaping modern design in Italy, and his ideas continue to inspire designers worldwide.
+
+## Design and innovation
+
+As you can imagine, the world of design and innovation is constantly evolving, and many teams strive to embrace new approaches to develop unique products and solutions. In this context, we have sought to distinguish ourselves by using the innovative design method of Bruno Munari, combined with new technologies and, as mentioned in the first part of the article, AI. Through an iterative and user-centered approach, our goal is to create experiences that are both functional and aesthetically pleasing.
+
+## Analysis and Research
+
+The initial phase of the design process is based on in-depth analysis of the context, goals, and user needs. This phase draws inspiration from Munari’s methodology, which places particular emphasis on observing and understanding user behaviors and expectations. Through interviews, surveys, and both online and offline tests, the team gathers valuable information to thoroughly understand the needs and preferences of users.
+
+## Ideation and Prototyping
+
+Once the necessary information is gathered, we move on to the ideation and prototyping phase. In line with Munari’s approach, brainstorming sessions are organized to generate innovative ideas and creative solutions to address the challenges identified in the analysis phase. These ideas are then translated into prototypes that allow for rapid evaluation of the proposed solutions and further refinement based on feedback received.
+
+## Iteration and Evaluation
+
+One of the distinctive features of Munari’s design method is the importance given to continuous iteration. It is crucial to understand the significance of continuously evaluating and improving one’s work. The developed prototypes are tested in real-life situations and undergo evaluation to ensure they meet the expectations and needs of users. This cycle of iteration and evaluation is repeated until a final product is achieved that fully reflects the team’s objectives and the feedback expressed by users.
+
+## Closed Beta and Community Interaction
+
+For those who may not be aware, we are pleased to announce that our product is currently in the closed beta phase. During this phase, we are building and improving the product through continuous interaction with the community of existing and new users who come from the waitlist. These users have the opportunity to have a sneak peek at the features, provide valuable feedback, and actively contribute to the public development of the product.
+
+## Become a Beta Tester
+
+If you haven’t had the opportunity to join the waitlist for Theta’s closed beta, we invite you to do so now. Be among the first to experience Theta and become part of our community.
+
+The first book I read by Munari was "Da cosa nasce cosa" ("From What Comes What"), and from there, my life changed. I discovered a new perspective.
+
+Take care, Gianluca
+
+## Keep reading
+- #1 Product of the Day on Product Hunt
+- The brand new Theta. Pivot, name and new identity.
+
+## Like what you read? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/articolo-nuovo-theta-brand.html
+
+← Tutti gli articoli
+
+8 apr 2023 · Rebrand · Theta
+
+# The brand new Theta. Pivot, name and new identity. | Part 1
+
+Written in English for the Theta blog, the startup I co-founded.
+
+What you will read in this article: Retrospective, The community, The decision phase, The change.
+
+Some of the most frequently asked questions we have been asked during this period are: "why did you do redesign?" and "why this logo?", but especially "why the change from Theta to Theta (with an h)?".
+
+To answer this it is necessary to take a step back and tell for a moment what the initial product was. With our startup, we launched our first product on the market in 2021: a no-code Flutter based app builder whose vision was to make app creation accessible to everyone.
+
+After several months of analysis, we decided to do a pivot. Let’s change everything. Let’s change the product. Let’s take the leap to also make the name change (which we were already talking about several months ago).
+
+## The community and the naming
+
+What was the reason for the name change?
+
+We admit, we made a design mistake. We thought and decided on the name (Teta) without thinking about the meaning of the word in different languages.
+
+Teta in a year and a half became known all over the world (+160 countries) developing a very diverse community, a global community, and then we got to the point where we were also known in Spain, Portugal, Brazil, then Latin America, the United States and all those areas where they speak Spanish.
+
+The name "Teta" actually created a problem for us from the beginning. One of the classic ironic comments under our posts was "Do you know what Teta means in Spanish?" We at first rode the wave joking and being ironic about our old name which means exactly boob in Spanish, however, then over time we realized that with investors there could be a problem. Effectively the name could make it seem, in the eyes of investors, like the usual company that was not serious or at least took lightly comments that came from all corners of the world.
+
+## April 2023, a new beginning: the change
+
+April 2023, the right time had come to change everything. We met together and after a long talk, we set ourselves a huge goal: to change everything (name, brand, design and product) in one month.
+
+Did we succeed? Yes, we changed the name, made a new brand and then created a new identity, a new design system based on versatile components and elements, modular elements, just like when you go to design an interface, with different visual elements, components, that put together in composition create a unique interface. Through this concept we developed the whole design.
+
+## The birth of the pictogram
+
+Starting from the theta waves, we started to make some graphic drafts, we tried to make them our own, stylize them. After that we tried to have them generated by artificial intelligence and the artificial intelligence created for us the very first draft of our current pictogram: a circle with totally random waves that simulate, in a very conceptual way, the theta waves created by our brain, enclosed in a circle that is like looking at our head from above.
+
+## Keywords
+
+As already partly anticipated, the keywords for this redesign were versatility, composable, so something buildable modular piece by piece, but above all youthfulness, freshness, dynamic, colorful.
+
+With the keywords we gave the foundation and then all that was mainly done was a lot of reference research, the creation of different moodboards, to understand also the different sign system and how we could integrate already existing icons that were useful for the UI and to actually understand what kind of fonts to use, how to use them and finally what colors to use and for what reason.
+
+## Our fonts: Degular Display and Manrope
+
+We decided to pick up the old fonts also to give continuity with the old product, and thus somehow create a common thread through a very recognizable visual element such as a font. But this time we gave a bigger push: Manrope becomes a secondary font and Degular Display officially enters the scene as a primary font, a font that takes on a special power in the whole visual identity of Theta.
+
+For what reason? Because we mainly use this font at a much larger size, almost as if it were a mega type, and above all we use weights like medium and semibold that accentuate those glyphs, those particular shapes, enhancing them.
+
+## Patterns
+
+The request was clear, the concept strong: twist the product, make it lighter and make it versatile, modular, fluid and dynamic.
+
+We started with simple shapes, the primary geometric shapes, put them together and began to imagine all the various outputs, all the various applications. Polygons, lines, dots, breaks, brain waves, generative waves, and then pastel colors, strong colors, saturated colors.
+
+The patterns then conceptually represent all the magic behind Theta: components, blocks, lines, packets, code.
+
+Well, this was just an intro, talk to you soon with the second part, where we will talk about our design method, all the background and some curiosities of the project made in one month.
+
+Take care, Gianluca
+
+## Keep reading
+- #1 Product of the Day on Product Hunt
+- Innovation and Design Inspired by Bruno Munari
+
+## Like what you read? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/articolo-product-hunt.html
+
+← Tutti gli articoli
+
+16 set 2023 · Product Hunt · Theta
+
+# #1 product of the day on Product Hunt (tips and tricks)
+
+Written in English for the Theta blog, the startup I co-founded.
+
+As you may have learned from our social media, on August 25th, we became the number 1 product of the day at our first launch with buildwiththeta on Product Hunt. (By the way, the third in our startup founders’ life).
+
+This article is to tell you all about our moves. What to do and what not to do, and especially to debunk some myths, perhaps! 👀
+
+Here are 11 points + a bonus:
+
+## 1/11 🕸️ Network
+
+Connect with as many people as possible through your primary social media channels, especially LinkedIn and Twitter. You’ll find people who are more interested and probably have been on Product Hunt for a while. Initially, these could be your primary channels, but not the only ones. Also, look for the top 500 makers and top 100 hunters lists so you can find their social profiles, connect, and start telling your story.
+
+## 2/11 ⏰ Timing
+
+The first hours of the launch are the most crucial. Make sure to reach the first position within 5 hours of the launch! This can create a real gap between you and your competitors. In our case, we immediately took the first position and tried to push it as much as possible to maintain it.
+
+## 3/11 🚨 Report to Product Hunt (if necessary)
+
+After being in the first place for 5 hours, something strange happened. We became second. The first place was occupied by a product that wasn’t even in the top 5 in the hours before or perhaps wasn’t visible, reaching almost double the number of our upvotes in less than half an hour. We reported this anomaly to Product Hunt via email and chatbot. They promptly investigated and removed that product.
+
+## 4/11 📱 Social Distribution
+
+Distribution through various channels, including WhatsApp groups, LinkedIn, Twitter, Facebook, Reddit, Telegram, and other platforms, should be well-done and consistent. We created customized text for direct messages, presentation posts, update posts, and follow-ups. This way, we optimized our time by copying and pasting while maintaining the same storytelling.
+
+If it’s your first launch, explore various channels at least 2 months before. If you’re already on your second or third launch, start at least a week ahead (you already know that channel, so warming up the audience will be enough).
+
+Advice: If you’re writing to friends or people you consider important, send personalized messages, or at least write a dedicated introduction to that person. In this case, copying and pasting might come across as rushed and cold.
+
+Here’s a brief recap of our social media activity (but don’t be scared, there are also some automations):
+- +600 private messages between LinkedIn and Twitter
+- +30 posts in Product Hunt groups worldwide
+- +10 groups between Telegram and WhatsApp, 1 live on TikTok
+- +20 posts during the 24 hours of the launch
+- +20 hours actively in front of the computer, answering +160 comments, reposting, and contacting other people
+
+## 5/11 🔜 Teaser and Scheduling
+
+The Teaser page is a must! We created it about 10 days before, but if you already have some material, I would do it a month before to accumulate followers for the launch. I noticed some friction and limitations in the UX of the teaser, but I recommend doing it with custom images and immediately sending the link to your contacts to activate "notify me" and receive the notification on the launch day.
+
+Even if it’s your first launch, to avoid last-minute anxiety and problems, I would schedule the launch. Don’t worry; it will always be 100% editable.
+
+## 6/11 ✅ Audience and Product Hunt User Quality
+
+A large audience, mainly consisting of Product Hunt members? You might have a slight advantage. We’ve heard this theory several times and maybe even experienced it during previous launches with the old product. We think it’s pointless to register people on the spot to get upvotes; it doesn’t help. Each user has a weight, and an upvote from a newly registered user is not worth as much as one from a user with a lot of karma.
+
+Example? In our two previous launches, despite having more upvotes at times, we didn’t climb the rankings because many of the votes came from users who had recently joined Product Hunt.
+
+## 7/11 ✏️ Creativity
+
+Give space and importance to creativity. For your logo, a .gif is better than a static image (although I noticed that Product Hunt says the opposite during the Teaser and Scheduling phase).
+
+How to do it? Create a GIF with logo animation, but remember to include at least 1 frame at the beginning with your logo/icon still. During the launch, especially for those viewing your products from a computer, hovering over your logo will trigger the animation. It will certainly catch more attention.
+
+And the product gallery? Well-designed, appealing, and clear graphics will undoubtedly give a good impression to those discovering you and therefore more attention.
+
+## 8/11 ❓ The Question. When to Launch?
+
+What is the best day for the launch? According to the standard, choose Tuesday, Wednesday, and Thursday for a larger audience.
+
+Choose Monday, Friday, Saturday, and Sunday if you want to secure a spot in the top three.
+
+However, despite this, there are sometimes significantly higher numbers on weekends than on days with more audience.
+
+Do you want to reach the first place for the week? In this case, the standard says to publish on Monday because it’s the official start of the Product Hunt week. However, we can also contradict this. We believe it’s the product that speaks in this case.
+
+After reaching the #1 product of the day on August 25th, we also reached: #1 Design tool of the week, #3 Developers tool of the week, #4 Design tool of the month.
+
+But, please, be aware that everything we’ve written cannot be scientifically proven. It’s all based on our launch experiences (the last one with Theta buildwiththeta.com).
+
+## 9/11 👉🏻 Second or More Launches? Then It Will Go Better.
+
+Who can know? Rumor has it that it does. We haven’t noticed this.
+
+## 10/11 🦸‍♂️ Hunter
+
+Is it really important to have one? Product Hunt says no. But we believe it’s important, depending on who you choose. If it’s a hunter who can mobilize large interested masses or has a very solid and active network, it makes sense. Otherwise, no.
+
+The day before the launch, after scheduling and adding the team as makers and our CMO as a hunter and maker, we chatted with Rohan, who volunteered as a hunter.
+
+How did we add the hunter after scheduling? We asked Product Hunt in the chat to add the hunter, sending Rohan’s username and the product link. Super fast support, in just a few hours.
+
+## 11/11 📅 Preparation Days
+
+How many days do you need to prepare for the launch? In our case, being already on PH and having an old network, we did it in a month. Are you launching for the first time? Perhaps 2 months in advance. Want a great launch? At least 1 month. In a hurry? At least 15 days.
+
+## ✚ Bonus
+
+The Product Hunt launch is a real marathon. It requires attention and dedication. You only have 24 hours to make your product known to the world.
+
+Create a good "maker comment," the first thing users will see at the launch. Empathetic, clear, with bullet points, and a call to action.
+
+Always respond to comments, and if you find a comment interesting, valuable, or fun, reward it.
+
+Our launch lasted 20 hours, and we allowed ourselves only 4 hours of sleep. During those hours of sleep, we preferred to keep the audience warm with scheduled posts on Meta and with scheduled direct messages through an automation program on Twitter.
+
+In conclusion, your support and feedback are necessary for other launchers and builders. This way, you will also gain their trust and, why not, support for your future launches.
+
+Product Hunt is a beautiful community, like a plant, it must be treated well and nurtured every day. In short, create your network within Product Hunt, participate actively. And if you’re new? As mentioned earlier, prepare for the launch at least 2 months in advance, and during those two months, in addition to preparing the launch material, start making yourself seen, start interacting, get known, and create discussions.
+
+Do you have other questions? Connect with our CMO on LinkedIn (Gianluca) ✨
+
+A special thanks to Rohan, the Invincible product hunting groups, and our Italian friends for their support during our launch.
+
+Take care, Theta team.
+
+## Keep reading
+- Innovation and Design Inspired by Bruno Munari
+- The brand new Theta. Pivot, name and new identity.
+
+## Like what you read? Let’s talk.
+
+
+---
+
+SOURCE: https://www.gianlucadottavio.com/articolo-tiktok-140k.html
+
+← Tutti gli articoli
+
+13 lug 2022 · TikTok · Theta
+
+# We grew a SaaS to 140K users with organic TikTok
+
+Originally published in English on Indie Hackers: read the original post and the comments.
+
+Hey there, 👋🏻 It’s Gianluca, co-founder of Teta, a low-code full-stack app builder, or if you like it better, an all-in-one low-code app builder. It was first published on 28 Sept 2021 in the Alpha version.
+
+Today, after 9 months Teta is in +170 countries worldwide and with +140,000 registered users (80% of them acquired organically through our socials and especially TikTok). Teta was the first SaaS to use TikTok as the main channel to launch alpha, with +50M global views, +400K global followers on socials, and a discord server with 12K members and 11 language channels.
+
+I hope that my experience will help you, let's dive right in!
+
+## Initial numbers and launch. Goal: to be Global from day zero
+- Sept 28th: 130 alpha testers by invitation
+- Sept 29th: first viral video on TikTok
+- Oct 1st: 285 alpha testers by invitation
+- Oct 6th: second viral video on TikTok
+- Oct 9th: third viral video on TikTok
+- Oct 10th: fourth viral video on TikTok
+- Oct 14th: 6211 we opened the alpha version to everyone, without invitation
+- Oct 29th: 22,000 registered users
+- Nov 28th: 60,000 registered users
+
+Ok we are only talking about TikTok Here is a 2021 Recap video 👉 Watch the recap video we were all incredulous at times by the results generated by TikTok and I learned that putting limits on yourself, filters, and not trying is the biggest mistake you can make on Social. I learned, also thanks to Andrea, the CEO of Teta, and a great friend of mine that we have to dream bigger and bigger and push harder and harder as long as all our strengths allow, feeding off the small achievements along the way.
+
+## Competitors, GenZ approach, trend research, and a lot of fun.
+
+We were the first in the SaaS world to use TikTok as the main social to tell the product. Super important acquisition channel for us, and if you wonder why just think that thanks to TikTok in 2 months we reached 60,000 registered users (80% of them organically).
+
+We wanted to be disruptive to the current competitive market (all the other players were always on the same social and with very institutional communication at times or at any rate always distant from the many young talents), the intent was to create super catchy content to go viral and acquire as many leads as possible in a very short time. We started from the analysis of the content that was running at that time on TikTok and we acted in two ways:
+- horizontal, seeing all the global visual and music trends
+- vertical, seeing all the trends in the tech and dev world.
+
+So we applied a Munari-like design process and methodology: What should I do? Has anyone done this before and better than me? We research, analyze, and take the positive values by scaling our product. We take the negative values and figure out what creates pain, and what is wrong, to avoid reproducing those mistakes. Now you may ask, "where is the fun in that?" What!? Do you think it's not already cool to do all these things? I go crazy, I get excited. But we didn't miss anything. We added a "PLUS": having fun ourselves first, joking around, being self-deprecating and laughing along with the community, and even becoming the court jesters. Why not indulge in a TikTok dance by showing some of the backstages of the startup? Do it. At the beginning of November, we had 40,000 registered users (80% from organic acquisition, thanks to TikTok content) with an acquisition cost of 0.02€ per user (0.40€ if we take into account paid, made on TikTok Ads only) going viral with 84 videos. Here are some links to the videos that generated the first 30M views (you can find all of them on our TikTok channel: @teta.so) 3.2 M views 👉 Watch on TikTok 7.1 M views 👉 Watch on TikTok Product Meme 👉 Watch on TikTok From Scratch Part 1 👉 Watch on TikTok
+
+## What have I learned?
+
+I learned that consistency is everything. From the day we started publishing speedcodes, we did it every day, never skipping a publication and especially never stopping responding to comments. I also learned that users were fed up with structured, institutional, grown-up Tone of Voice. They needed normal people with whom they could talk, and share thoughts naturally. We simply spoke our own language, fresh, natural TOV that spared no jokes or fat laughs. I learned first of all that well-researched content can really win and even win on TikTok Business, which does not go well with large acquisition numbers (Am I advising against using TikTok Business? At least in the initial phase yes, my personal experience was that we did very well to push first with organic with beautifully crafted content. Since activating the Business Profile, TikTok's metrics have dropped dramatically.)
+
+## What about today? We are going to launch TetaCMS on Product Hunt 👩‍🚀
+
+Today Teta is the most globally followed low-code full-stack builder on socials, present in more than 170 countries with more than 140,000 registered users on the platform. You can find Teta on Instagram, TikTok, Twitter, Facebook, Linkedin, Reddit, Youtube, and a Discord Server with 12,000 members, super active and helping us every day to improve Teta.
+
+Get quick access to all our social 👉 linktr.ee/teta.so See more trivia and our Open metrics 👉teta.so/metrics
+
+## July 18 will be the launch of our CMS on Product Hunt, we are super excited about this event and can't wait to tell you more. In the meantime, if you want to take a look, here is the Upcoming Product you can sign up for
+
+👉 producthunt.com/upcoming/teta-cms
+
+Wish us good luck ✨ and if you want to help us out, share the upcoming product with your best friends or anyone who might be interested in our product. 🚀
+
+I am available for questions in the comments!
+
+Gianluca @Teta
+
+## Keep reading
+- #1 Product of the Day on Product Hunt
+- The brand new Theta. Pivot, name and new identity.
+
+## Like what you read? Let’s talk.

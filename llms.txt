@@ -1,0 +1,79 @@
+# Gianluca d'Ottavio
+
+> Gianluca d'Ottavio (also written Gianluca Dottavio) is a full stack designer based in Rome, Italy: brand, interaction and product designer, ex-founder (co-founder of Theta, a no-code app builder that reached 300,000 users) and lecturer in interaction and visual design at IED Roma. He helps founders and startups build clear, consistent brands and digital products that sell. Partner at Eleventh. Freelance as Fluid since 2018. Languages: Italian, English, Spanish. The website is bilingual (Italian default, English toggle).
+
+## Services
+- Brand identity and rebrand: archetype, tone of voice, logo, palette, typography, guidelines.
+- Digital product: UI, UX and service design for apps, platforms and websites.
+- Interaction and spec-driven design: heuristic evaluation, usability tests, user flows, prototypes, design tokens.
+- 1:1 consulting for founders: review of brand, site or app, written action plan.
+- Motion design and visual design for social, ads and launches.
+
+## Contact and profiles
+- Book a free 30-minute call: https://cal.com/gianluca-dottavio/30min
+- Website: https://www.gianlucadottavio.com/
+- LinkedIn: https://www.linkedin.com/in/gianlucadottavio/
+- Behance: https://www.behance.net/gianlucadottavio
+- Instagram: https://www.instagram.com/gianlucadottavio/
+
+## Main pages
+- [Home](https://www.gianlucadottavio.com/): services, methods, brand archetype quiz, FAQ.
+- [Portfolio](https://www.gianlucadottavio.com/portfolio.html): brand, digital product, motion and visual work.
+- [CV](https://www.gianlucadottavio.com/cv.html): full résumé ([PDF](https://www.gianlucadottavio.com/files/Gianluca-dOttavio-CV.pdf)).
+
+## Case studies
+- [Mobilize - Renault Group (Mobilize Financial Services), Customer Space redesign](https://www.gianlucadottavio.com/progetto-mobilize.html): Digital product, 2025. Interaction and service designer at Sketchin.
+- [Lamborghini, website UX](https://www.gianlucadottavio.com/progetto-lamborghini.html): Digital product, 2023–2024, under NDA. Heuristic analysis of lamborghini.com, benchmark, accessibility (WCAG) and internal communication. Interaction and service designer.
+- [CiaoDott Rebrand](https://www.gianlucadottavio.com/progetto-ciaodott-brand.html): Brand design, 2026, with Eleventh. Rebrand of a startup building voice AI assistants for patients.
+- [CiaoDott Website](https://www.gianlucadottavio.com/progetto-ciaodott-sito.html): Digital product, 2026. Homepage redesign in Webflow in 10 days for the PR launch of 17 March.
+- [Rulen Rebrand (ex LexSA)](https://www.gianlucadottavio.com/progetto-rulen-brand.html): Brand design, 2026, with Eleventh. Renaming, brand identity, website and launch of the €1.8M round for a tax tech company.
+- [KOR Brand Identity](https://www.gianlucadottavio.com/progetto-kor-brand.html): Brand design, 2026, with Eleventh. Intentional movement studio: mark, palette, typography, brand book.
+- [Cactus Media Rebrand](https://www.gianlucadottavio.com/progetto-cactus-brand.html): Brand design, 2026, with Handfactory. New logo and brand system for a digital and tech agency.
+- [TextYess Website](https://www.gianlucadottavio.com/progetto-textyess-sito.html): Digital product, 2026. Website redesign in Framer in 15 days for an AI agents for eCommerce company.
+- [Z_One Website](https://www.gianlucadottavio.com/progetto-zone.html): Digital product, 2026. UX/UI design of the site of Z_One, a pre-seed and seed fund managed by Eureka! Venture SGR.
+
+## Articles
+- [We grew a SaaS to 140K users with organic TikTok (Jul 2022)](https://www.gianlucadottavio.com/articolo-tiktok-140k.html)
+- [#1 Product of the Day on Product Hunt: tips and tricks (Sep 2023)](https://www.gianlucadottavio.com/articolo-product-hunt.html)
+- [The brand new Theta: pivot, name and new identity (Apr 2023)](https://www.gianlucadottavio.com/articolo-nuovo-theta-brand.html)
+- [Innovation and Design Inspired by Bruno Munari (Jun 2022)](https://www.gianlucadottavio.com/articolo-munari-design-method.html)
+
+## Optional
+- [Full text of the site](https://www.gianlucadottavio.com/llms-full.txt)
+
+# Curriculum summary
+
+## Experience
+- Eleventh, partner (remote, Nov 2025 – today): digital design, product, UX/UI, visual and brand design. Eleventh is the agency for PR & comms, brand, digital design and startup strategy.
+- Fluid (Gianluca d'Ottavio), freelance designer (remote, Jan 2018 – today): interaction design, product, UX/UI, visual, brand.
+- We Meet Brands, freelance UX/UI designer (Rome, Oct 2025 – today).
+- TextYess, consultant, product and brand designer (remote, Jun 2025 – Jan 2026).
+- Sketchin, consultant, interaction and service designer (Rome, Nov 2023 – Aug 2026): projects for Mobilize (customer space), Cornerstone, Merlin and Lamborghini Automobili. User research, data and heuristic analysis, interaction design, service design, experience and design strategy, customer journey design and strategic email marketing flows.
+- Teta (Onda Teta srl), co-founder, CMO and Head of design (Rome, NYC, Berlin, May 2020 – Nov 2023): no-code app builder. Global launch with 300,000+ users in 160 countries; community of 13K members on Discord; 30M+ views on TikTok in one year; pre-seed round of 600K+ with Exor Ventures as lead investor; product pivot, new brand and visual identity, B2B marketing strategy, growth strategies.
+- IED Roma, lecturer in interaction and visual design (Rome, Oct 2021 – today): Media design (bachelor), UI&AI and Graphic (master), Figma, branding and Adobe Illustrator; thesis advisor 2023 and 2024.
+- Handfactory, motion and brand designer (Rome, Milan, Sep 2023): projects for LEC by Charles Leclerc and Red Bull Italia.
+- Melazero, motion designer (Rome, Sep–Dec 2022): Accredia rebrand.
+- Parco Archeologico del Colosseo, media and visual designer (Rome, Jun 2021 – Jan 2022).
+- United Nations WFP, media, UX and UI designer (Rome, Oct 2020 – Oct 2021).
+- Uerre & Co. srl, visual designer (Campobasso, 2020).
+- AG Master Dance dance school, designer (Campobasso, Aug 2017 – Jun 2025): cross-platform, ATL and BTL campaigns.
+
+## Education
+- Y Combinator Startup School (remote, 2022–23).
+- IED Istituto Europeo di Design, Rome (2017–2020): bachelor's degree in Media design, 110/110 cum laude; corporate thesis for the Parco Archeologico del Colosseo.
+- Liceo scientifico A. Romita, Campobasso (2011–2017).
+- DELE B1 Spanish, Instituto Cervantes (2011).
+
+## Awards and honors
+- #1 Product of the Day on Product Hunt (Teta; #1 design tool and #3 dev tool of the week).
+- Top 10 Italian startups 2022 (Startitup, Teta).
+- IED Design Awards 2020, winner (media design thesis for the Parco Archeologico del Colosseo).
+- HubArt Matera 2018, winner (Rai Com, Frisk AR app: UI and branding).
+
+## Languages and tools
+- Italian (native), Spanish (B1), English (B2, working towards C1).
+- Tools: Midjourney, Kling AI, Topaz, Magnific, Figma, Framer, Illustrator, Photoshop, After Effects, InDesign, Notion, Sketch, TD099, Cinema 4D, Arena, DaVinci Resolve, Favro, Zapier, ViralLoops, Keynote, Slack, PowerPoint, Slido, Google Workspace, Octopus, Microsoft 365, Amplitude, GA4.
+
+## Mentoring and side projects
+- BNL (BNP Paribas) and Rai, design and marketing mentor, LVenture SmartLab (Rome, 2022).
+- StartupGrind X CB, volunteer speaker and organizer for the Campobasso chapter (Jan 2024 – today).
