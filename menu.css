@@ -34,3 +34,9 @@ body.mopen{overflow:hidden}
 .lt .cvl h3 a.xl{text-decoration-color:#b9b6ae}.lt .cvl h3 a.xl:hover{text-decoration-color:var(--lime)}
 .lt .btn{background:var(--lime);color:#fff}.lt .cvl h3 span{color:var(--mute)}
 .lt :focus-visible{outline-color:var(--ink)}
+.lt{--bg:#fff}
+.cvl>li.wl{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:1rem;align-items:start}.cvl li.wl>*{grid-column:2}.cvl li.wl>.cvlg{grid-column:1;grid-row:1/span 5;width:44px;height:44px;border-radius:50%}
+.tls{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem .6rem}.tls li{display:flex;flex-direction:column;align-items:center;gap:.4rem;text-align:center;font-size:.8rem;color:var(--mute);line-height:1.2}.tls img{width:36px;height:36px;object-fit:contain}
+.cvk a img{height:20px;width:auto;display:block}.cvk a{min-height:40px}
+@media(max-width:480px){.tls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cvk a img{max-width:96px;max-height:22px;width:auto;height:auto;object-fit:contain}.cvk a img[src*='mini'],.cvk a img[src*='raicom'],.cvk a img[src*='indiehackers']{height:22px}
