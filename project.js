@@ -11,3 +11,5 @@ addEventListener('pointermove',e=>{if(!d)return;const dx=e.clientX-x0;moved=Math
 addEventListener('pointerup',()=>{if(!d)return;d=false;t.classList.remove('drag');if(moved>4){const i=Math.round(t.scrollLeft/step());t.scrollTo({left:i*step(),behavior:'smooth'})}});
 t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')n.click();if(e.key==='ArrowLeft')p.click()});t.tabIndex=0;t.setAttribute('role','region');
 up()})})();
+
+;(function(){document.querySelectorAll('.wv').forEach(function(w){w.querySelectorAll('.wv-dev button').forEach(function(b){b.addEventListener('click',function(){w.classList.toggle('mob',b.dataset.d==='mob');w.querySelectorAll('.wv-dev button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})})})})();
