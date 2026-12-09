@@ -119,7 +119,7 @@ let k=0;
 const go=()=>{if(k>=Z.length){timer=setTimeout(()=>{ico&&ico.remove();ico=null},500);return}
 const [x,g]=Z[k++];x.classList.add('off');g.forEach((l,j)=>setTimeout(()=>l.classList.add('on'),140+j*45));timer=setTimeout(go,110)};
 timer=setTimeout(go,1400)};
-run();document.addEventListener('langchange',run)})();
+if(document.documentElement.classList.contains('ld'))document.addEventListener('loaderdone',run,{once:true});else run();document.addEventListener('langchange',run)})();
 
 /* anelli dei pulsanti: scala per asse in base alle dimensioni reali (animazione solo transform/opacity, fluida su mobile) */
 (()=>{const set=e=>{const w=e.offsetWidth,h=e.offsetHeight;if(!w||!h)return;const d=e.classList.contains('mcta')?9:14;e.style.setProperty('--sx',(1+2*d/w).toFixed(4));e.style.setProperty('--sy',(1+2*d/h).toFixed(4));const R=h/2+d;e.style.setProperty('--rx',(R/(1+2*d/w)).toFixed(2)+'px');e.style.setProperty('--ry',(R/(1+2*d/h)).toFixed(2)+'px')};
