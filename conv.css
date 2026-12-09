@@ -352,3 +352,7 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .mcta.book::before,.mcta.book::after{animation-name:bring2}
 @keyframes bring2{0%{inset:0;opacity:.9}60%,100%{inset:-9px;opacity:0}}
 html,body{overflow-x:clip}
+.hero2 h1 em .tl{opacity:0}.hero2 h1 em .tl.on{opacity:1}
+.hero2 h1 .ti{position:absolute;translate:0 -50%;font-size:.62em;line-height:1;opacity:0;pointer-events:none;white-space:nowrap;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;letter-spacing:0}
+.hero2 h1 .ti.show{opacity:1}.hero2 h1 .ti.out{opacity:0;transition:opacity .35s}
+@media(prefers-reduced-motion:reduce){.hero2 h1 em .tl{opacity:1}.hero2 h1 .ti{display:none}}

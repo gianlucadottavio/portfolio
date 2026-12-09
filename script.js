@@ -95,3 +95,24 @@ last=card.querySelector('.ph')};
 const SEL='.card[data-cat=motion],.card[data-cat=visual]';
 g.addEventListener('click',e=>{const card=e.target.closest(SEL);if(!card)return;if(!card.querySelector('video')&&!card.dataset.slides)return;if(e.target.closest('button,a'))return;if(!e.target.closest('.ph'))return;open(card)});
 g.querySelectorAll(SEL+' .ph').forEach(p=>{p.style.cursor='zoom-in';p.tabIndex=0;p.setAttribute('role','button');p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(p.closest('.card'))}})})})();
+
+/* hero: "full stack designer" scritto lettera per lettera, con icona che cambia davanti al cursore */
+(()=>{const h=document.querySelector('.hero2 h1');if(!h)return;
+const IC=['🧑‍💻','✍️','✅','✨','🤔','🍏','🎨','💡','⚡','🖥️','📱','🧩','🚀','🔧','🎯','📐','🧠','🖌️'];
+let timer,ico;
+const run=()=>{clearTimeout(timer);if(ico){ico.remove();ico=null}
+const em=h.querySelector('em');if(!em)return;
+const txt=em.dataset.t||em.textContent;em.dataset.t=txt;
+em.textContent='';const sr=document.createElement('span');sr.className='sr';sr.textContent=txt;em.appendChild(sr);
+const L=[...txt].map(c=>{const s=document.createElement('span');s.className='tl';s.setAttribute('aria-hidden','true');s.textContent=c;em.appendChild(s);return s});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){L.forEach(s=>s.classList.add('on'));return}
+h.style.position='relative';
+ico=document.createElement('span');ico.className='ti';ico.setAttribute('aria-hidden','true');h.appendChild(ico);
+const place=s=>{const a=h.getBoundingClientRect(),b=s.getBoundingClientRect();ico.style.left=(b.right-a.left+4)+'px';ico.style.top=(b.top-a.top+b.height/2)+'px'};
+let i=0,k=Math.floor(Math.random()*IC.length);
+const step=()=>{if(i>=L.length){ico.classList.add('out');timer=setTimeout(()=>{ico&&ico.remove();ico=null},400);return}
+const s=L[i++];s.classList.add('on');
+if(s.textContent.trim()){ico.textContent=IC[k++%IC.length];ico.classList.add('show');place(s)}
+timer=setTimeout(step,85)};
+timer=setTimeout(step,700)};
+run();document.addEventListener('langchange',run)})();
