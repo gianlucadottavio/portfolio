@@ -95,3 +95,19 @@ last=card.querySelector('.ph')};
 const SEL='.card[data-cat=motion],.card[data-cat=visual]';
 g.addEventListener('click',e=>{const card=e.target.closest(SEL);if(!card)return;if(!card.querySelector('video')&&!card.dataset.slides)return;if(e.target.closest('button,a'))return;if(!e.target.closest('.ph'))return;open(card)});
 g.querySelectorAll(SEL+' .ph').forEach(p=>{p.style.cursor='zoom-in';p.tabIndex=0;p.setAttribute('role','button');p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(p.closest('.card'))}})})})();
+/* Tabellone aeroporto (split-flap) su "full stack designer" nella hero */
+(()=>{const run=()=>{const em=document.querySelector('.hero2 h1 em');if(!em)return;const txt=em.textContent;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+em.setAttribute('aria-label',txt);em.innerHTML='';const cells=[];
+txt.split(' ').forEach((w,wi,arr)=>{const word=document.createElement('span');word.setAttribute('aria-hidden','true');word.style.whiteSpace='nowrap';word.style.display='inline-block';
+[...w].forEach(ch=>{const c=document.createElement('span');c.className='fl-c';c.textContent=ch;c.dataset.ch=ch;word.appendChild(c);cells.push(c)});em.appendChild(word);if(wi<arr.length-1)em.appendChild(document.createTextNode(' '))});
+cells.forEach(c=>{c.style.width=c.getBoundingClientRect().width+'px'});
+const A='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';let n=0;
+cells.forEach(c=>{c.textContent=' ';c.classList.add('fl-b')});
+cells.forEach((c,i)=>{const steps=7+Math.floor(Math.random()*7),t0=450+i*55;let k=0;
+const tick=()=>{k++;c.classList.remove('fl-f');void c.offsetWidth;c.classList.add('fl-f');
+if(k>=steps){c.textContent=c.dataset.ch;c.classList.remove('fl-b');return}
+c.textContent=A[Math.floor(Math.random()*A.length)];setTimeout(tick,60)};
+setTimeout(tick,t0)})};
+let ready=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();
+ready.then(run);document.addEventListener('langchange',()=>setTimeout(run,50))})();

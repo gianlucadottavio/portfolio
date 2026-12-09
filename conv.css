@@ -341,3 +341,8 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .sel{display:inline-block;margin-bottom:1.1rem;padding:.35rem .95rem;border:1px solid var(--lime);border-radius:999px;color:var(--lime);font-size:.9rem;letter-spacing:.02em}
 
 .wrap.hero:has(.sel){display:flex;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}.wrap.hero .sel{margin:0 0 1.2rem;white-space:nowrap}
+.fl-c{display:inline-block;text-align:center;transform-origin:50% 50%}
+.fl-c.fl-b{opacity:.9}
+.fl-c.fl-f{animation:flp .06s linear}
+@keyframes flp{0%{transform:rotateX(-80deg);opacity:.4}100%{transform:rotateX(0);opacity:1}}
+.hero2 h1 em{perspective:400px}
