@@ -346,3 +346,13 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .fl-c.fl-f{animation:flp .06s linear}
 @keyframes flp{0%{transform:rotateX(-80deg);opacity:.4}100%{transform:rotateX(0);opacity:1}}
 .hero2 h1 em{perspective:400px}
+/* Pulsanti vivi: anello che si espande e svanisce, come il ripple del toggle (due onde sfasate) */
+.book{position:relative}
+.book::before,.book::after{content:'';position:absolute;inset:0;border-radius:999px;border:1.5px solid var(--lime);pointer-events:none;opacity:0;animation:bring 3.2s cubic-bezier(.2,.6,.3,1) infinite}
+.book::after{animation-delay:1.6s}
+.btn.ghost.book::before,.btn.ghost.book::after{border-color:rgba(255,96,0,.9)}
+@keyframes bring{0%{inset:0;opacity:.9}60%,100%{inset:-14px;opacity:0}}
+.book:hover::before,.book:hover::after{animation-play-state:paused;opacity:0}
+.mcta.book::before,.mcta.book::after{animation-name:bring2}
+@keyframes bring2{0%{inset:0;opacity:.9}60%,100%{inset:-9px;opacity:0}}
+html,body{overflow-x:clip}
