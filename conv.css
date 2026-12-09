@@ -379,3 +379,8 @@ header.top .mbtn i,.mbtn#mbtn i{background:#000}
 header.top .mbtn:hover,.mbtn#mbtn:hover{border-color:var(--lime);filter:brightness(1.08)}
 
 .fcap{margin:0 0 .9rem;color:var(--mute);font-size:.95rem}
+
+/* progetti in evidenza: griglia 2x2 su mobile/tablet */
+@media(max-width:999px){.grid.f4{grid-template-columns:repeat(2,1fr);gap:1.5rem .7rem}.grid.f4 .ph{border-radius:18px}.grid.f4 .card h3{font-size:.95rem;margin-top:.55rem}.grid.f4 .card small{font-size:.8rem}}
+.sech{align-items:center}.sech .btn{margin-bottom:0}
+@media(max-width:999px){.sech{flex-wrap:nowrap;gap:.8rem}.sech h2{font-size:clamp(1.55rem,6.6vw,2.2rem);line-height:1.1}.sech .btn{padding:.55rem .95rem;font-size:.85rem;white-space:nowrap}}
