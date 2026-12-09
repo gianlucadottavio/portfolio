@@ -417,7 +417,7 @@ SOURCE: https://www.gianlucadottavio.com/progetto-lamborghini.html
 This project is under NDA , so I will only tell what I took care of during my time on it.
 - 01 Analisi euristica Analisi euristica di tutto il sito web lamborghini.com.
 - 02 Ricerca e benchmark Ricerca e benchmark sull’innovazione e sull’interazione dei siti dei competitor e dei comparable nel mondo dell’automotive, delle supercar e del lusso.
-- 03 Accessibilità Analisi e report sull’accessibilità del sito e possibili scenari di miglioramento con l’utilizzo delle WCAG.
+- 03 Accessibilità Analisi e report sull’accessibilità del sito e possibili scenari di miglioramento con l’utilizzo dei livelli di conformità WCAG.
 - 04 Comunicazione interna Analisi e riprogettazione di campagne di comunicazione interna.
 
 Work screenshots from Figma, blurred because of the NDA.

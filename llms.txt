@@ -23,7 +23,7 @@
 
 ## Case studies
 - [Mobilize - Renault Group (Mobilize Financial Services), Customer Space redesign](https://www.gianlucadottavio.com/progetto-mobilize.html): Digital product, 2025. Interaction and service designer at Sketchin.
-- [Lamborghini, website UX](https://www.gianlucadottavio.com/progetto-lamborghini.html): Digital product, 2023–2024, under NDA. Heuristic analysis of lamborghini.com, benchmark, accessibility (WCAG) and internal communication. Interaction and service designer.
+- [Lamborghini, website UX](https://www.gianlucadottavio.com/progetto-lamborghini.html): Digital product, 2023–2024, under NDA. Heuristic analysis of lamborghini.com, benchmark, accessibility (WCAG conformance levels) and internal communication. Interaction and service designer.
 - [CiaoDott Rebrand](https://www.gianlucadottavio.com/progetto-ciaodott-brand.html): Brand design, 2026, with Eleventh. Rebrand of a startup building voice AI assistants for patients.
 - [CiaoDott Website](https://www.gianlucadottavio.com/progetto-ciaodott-sito.html): Digital product, 2026. Homepage redesign in Webflow in 10 days for the PR launch of 17 March.
 - [Rulen Rebrand (ex LexSA)](https://www.gianlucadottavio.com/progetto-rulen-brand.html): Brand design, 2026, with Eleventh. Renaming, brand identity, website and launch of the €1.8M round for a tax tech company.
