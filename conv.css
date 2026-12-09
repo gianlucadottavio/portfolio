@@ -318,3 +318,24 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .acar .acard,.acar .acard.act{flex:none;transform:none;opacity:1}.acar .acard .aimg{border-radius:24px}.acar-nav{display:none}}
 .arts h2{margin-bottom:1.2rem}.arts .intro{margin-bottom:1.5rem}@media(min-width:1000px){.acard .at{font-size:1.05rem}}
 @media(min-width:1000px){.acar .apill{opacity:0;transition:opacity .3s,background .3s,color .3s}.acar .acard:hover .apill,.acar .acard:focus-visible .apill{opacity:1}}
+
+.sc.sig .sc-g img{aspect-ratio:3/4}.sc.li .sc-g img{aspect-ratio:4/5}.sc.be .sc-g img{aspect-ratio:450/352}
+
+/* Interaction e spec driven design: click sul bottone e sul toggle, poi compaiono misure e token */
+.viz .ixcur{animation:ixcur 7s ease-in-out infinite}
+@keyframes ixcur{0%{transform:translate(340px,28px)}14%,20%{transform:translate(138px,122px)}38%,46%{transform:translate(84px,188px)}62%,100%{transform:translate(340px,28px)}}
+.viz .ixr1{animation:ixr1 7s infinite}.viz .ixr2{animation:ixr2 7s infinite}
+@keyframes ixr1{0%,17%{opacity:0;transform:scale(.4)}18%{opacity:1}30%,100%{opacity:0;transform:scale(3.6)}}
+@keyframes ixr2{0%,41%{opacity:0;transform:scale(.4)}42%{opacity:1}54%,100%{opacity:0;transform:scale(3.6)}}
+.viz .ixbtn{animation:ixbtn 7s infinite}
+@keyframes ixbtn{0%,17%{fill:rgba(255,96,0,0)}20%{fill:rgba(255,96,0,.5)}34%,92%{fill:rgba(255,96,0,.14)}100%{fill:rgba(255,96,0,0)}}
+.viz .ixknob{animation:ixknob 7s ease-in-out infinite}
+@keyframes ixknob{0%,41%{transform:translateX(0);fill:rgba(255,255,255,.6)}48%,92%{transform:translateX(36px);fill:#FF6000}98%,100%{transform:translateX(0);fill:rgba(255,255,255,.6)}}
+.viz .ixs{animation:ixs 7s infinite}.viz .ixt1{animation-delay:.2s}.viz .ixt2{animation-delay:.4s}.viz .ixt3{animation-delay:.6s}
+@keyframes ixs{0%,56%{opacity:0;transform:translateY(6px)}66%,90%{opacity:1;transform:none}97%,100%{opacity:0}}
+.viz .ixd{vector-effect:none;stroke-width:1.1;stroke-dasharray:1;stroke-dashoffset:1;animation:ixd 7s infinite}
+@keyframes ixd{0%,58%{stroke-dashoffset:1}70%,90%{stroke-dashoffset:0}97%,100%{stroke-dashoffset:1}}
+.viz .ixok{animation-delay:.7s}
+
+.acard .adl{padding:0 .5rem;margin-bottom:-.6rem;font-size:.85rem;letter-spacing:.02em;color:var(--mute)}.acard .adl time{display:block}
+.sel{display:inline-block;margin-bottom:1.1rem;padding:.35rem .95rem;border:1px solid var(--lime);border-radius:999px;color:var(--lime);font-size:.9rem;letter-spacing:.02em}
