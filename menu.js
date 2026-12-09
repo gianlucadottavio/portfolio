@@ -1,7 +1,7 @@
 (()=>{
 const D=[
-['Sezioni','Sections',[['Per te','For you','index.html#per-chi'],['Servizi','Services','index.html#servizi'],['Metodo','Method','index.html#metodo'],['Test brand','Brand quiz','index.html#archetipo'],['Social','Social','index.html#social'],['Articoli','Articles','index.html#articoli'],['Contatti','Contact','index.html#contatti']]],
-['Pagine','Pages',[['Home','Home','index.html'],['Portfolio','Portfolio','portfolio.html'],['Percorso e CV','Background and résumé','cv.html']]]
+['Pagine','Pages',[['Home','Home','index.html'],['Portfolio','Portfolio','portfolio.html'],['Esperienza e CV','Experience and résumé','cv.html'],['Test brand','Brand quiz','index.html#archetipo']]],
+['Sezioni della home','Home sections',[['Per te','For you','index.html#per-chi'],['Servizi','Services','index.html#servizi'],['Metodo','Method','index.html#metodo'],['Social','Social','index.html#social'],['Articoli','Articles','index.html#articoli'],['Referenze','Testimonials','index.html#referenze'],['Contatti','Contact','index.html#contatti']]]
 ];
 const nav=document.querySelector('header .bar nav');if(!nav)return;
 const here=location.pathname.split('/').pop()||'index.html';

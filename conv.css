@@ -313,3 +313,8 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 @media(max-width:700px){.recs .rec-grid{column-count:1}}
 .recs article{display:block}.recs article>p+p{margin-top:.8rem}.recs article footer{margin-top:1.2rem;color:var(--ink)}
 .recs article footer b{color:var(--ink)}
+
+@media(min-width:1000px){.acar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem;overflow:visible;scroll-snap-type:none;max-width:1280px;margin:0 auto;padding:1rem clamp(1.25rem,4vw,3rem)}
+.acar .acard,.acar .acard.act{flex:none;transform:none;opacity:1}.acar .acard .aimg{border-radius:24px}.acar-nav{display:none}}
+.arts h2{margin-bottom:1.2rem}.arts .intro{margin-bottom:1.5rem}@media(min-width:1000px){.acard .at{font-size:1.05rem}}
+@media(min-width:1000px){.acar .apill{opacity:0;transition:opacity .3s,background .3s,color .3s}.acar .acard:hover .apill,.acar .acard:focus-visible .apill{opacity:1}}
