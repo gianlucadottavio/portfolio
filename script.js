@@ -120,3 +120,9 @@ const go=()=>{if(k>=Z.length){timer=setTimeout(()=>{ico&&ico.remove();ico=null},
 const [x,g]=Z[k++];x.classList.add('off');g.forEach((l,j)=>setTimeout(()=>l.classList.add('on'),140+j*45));timer=setTimeout(go,110)};
 timer=setTimeout(go,1400)};
 run();document.addEventListener('langchange',run)})();
+
+/* anelli dei pulsanti: scala per asse in base alle dimensioni reali (animazione solo transform/opacity, fluida su mobile) */
+(()=>{const set=e=>{const w=e.offsetWidth,h=e.offsetHeight;if(!w||!h)return;const d=e.classList.contains('mcta')?9:14;e.style.setProperty('--sx',(1+2*d/w).toFixed(4));e.style.setProperty('--sy',(1+2*d/h).toFixed(4))};
+const all=[...document.querySelectorAll('.book')];all.forEach(set);
+if('ResizeObserver'in window){const ro=new ResizeObserver(es=>es.forEach(x=>set(x.target)));all.forEach(e=>ro.observe(e))}
+addEventListener('resize',()=>all.forEach(set));document.addEventListener('langchange',()=>setTimeout(()=>all.forEach(set),50))})();
