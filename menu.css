@@ -40,3 +40,4 @@ body.mopen{overflow:hidden}
 .cvk a img{height:20px;width:auto;display:block}.cvk a{min-height:40px}
 @media(max-width:480px){.tls{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cvk a img{max-width:96px;max-height:22px;width:auto;height:auto;object-fit:contain}.cvk a img[src*='mini'],.cvk a img[src*='raicom'],.cvk a img[src*='indiehackers']{height:22px}
+@media(min-width:761px){.mnav .mg>div:first-child{display:none}}
