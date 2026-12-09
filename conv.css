@@ -370,3 +370,10 @@ html.ld .hero2 h1,html.ld .hero2 .sub,html.ld .hero2 .stage,html.ld .hero2 .cta,
 .ldr-h{position:absolute;display:flex;font:300 clamp(1.8rem,7.4vw,3.6rem)/1 var(--fb);letter-spacing:-.04em;color:var(--lime)}
 .ldr-h span{opacity:0;transform:translateY(.5em);transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1)}.ldr-h span.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.ldr{display:none}}
+
+.sech{margin-bottom:2.2rem;display:flex;align-items:flex-end;justify-content:space-between;gap:1rem 1.5rem;flex-wrap:wrap}.sech h2{margin-bottom:0}.sech .btn{flex:none;margin-bottom:.3rem}
+
+/* pulsante menu arancione */
+header.top .mbtn,.mbtn#mbtn{background:var(--lime);border-color:var(--lime)}
+header.top .mbtn i,.mbtn#mbtn i{background:#000}
+header.top .mbtn:hover,.mbtn#mbtn:hover{border-color:var(--lime);filter:brightness(1.08)}
