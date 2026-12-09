@@ -341,10 +341,7 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .sel{display:inline-block;margin-bottom:1.1rem;padding:.35rem .95rem;border:1px solid var(--lime);border-radius:999px;color:var(--lime);font-size:.9rem;letter-spacing:.02em}
 
 .wrap.hero:has(.sel){display:flex;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}.wrap.hero .sel{margin:0 0 1.2rem;white-space:nowrap}
-.fl-c{display:inline-block;overflow:hidden;vertical-align:baseline;padding:.16em 0;margin:-.16em 0;text-align:center}
-.fl-i{display:block}
-.fl-r{animation:flr .085s ease-out both}
-@keyframes flr{0%{transform:translateY(-55%);opacity:0}100%{transform:none;opacity:1}}
+
 /* Pulsanti vivi: anello che si espande e svanisce, come il ripple del toggle (due onde sfasate) */
 .book{position:relative}
 .book::before,.book::after{content:'';position:absolute;inset:0;border-radius:999px;border:1.5px solid var(--lime);pointer-events:none;opacity:0;animation:bring 3.2s cubic-bezier(.2,.6,.3,1) infinite}
