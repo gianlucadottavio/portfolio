@@ -353,7 +353,6 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 @keyframes bring2{0%{inset:0;opacity:.9}60%,100%{inset:-9px;opacity:0}}
 html,body{overflow-x:clip}
 .hero2 h1 em .tl{opacity:0}.hero2 h1 em .tl.on{opacity:1}
-.hero2 h1 .ti{position:absolute;translate:0 -50%;display:flex;justify-content:center;gap:.12em;font-size:.44em;line-height:1;pointer-events:none;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;letter-spacing:0}
-.hero2 h1 .ti span{opacity:0;transform:scale(.4);transition:opacity .2s,transform .3s cubic-bezier(.2,.8,.2,1)}.hero2 h1 .ti span.on{opacity:1;transform:none}
-.hero2 h1 .ti.out{opacity:0;transition:opacity .3s}
+.hero2 h1 .ti{position:absolute;translate:0 -52%;display:flex;justify-content:space-between;align-items:center;font-size:.62em;line-height:1;pointer-events:none;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;letter-spacing:0;animation:fade 1s .5s both}
+.hero2 h1 .ti span{transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}.hero2 h1 .ti span.off{opacity:0;transform:scale(.6)}
 @media(prefers-reduced-motion:reduce){.hero2 h1 em .tl{opacity:1}.hero2 h1 .ti{display:none}}

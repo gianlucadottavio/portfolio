@@ -108,13 +108,14 @@ const L=[...txt].map(c=>{const s=document.createElement('span');s.className='tl'
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){L.forEach(s=>s.classList.add('on'));return}
 h.style.position='relative';
 ico=document.createElement('span');ico.className='ti';ico.setAttribute('aria-hidden','true');
-IC.slice(0,12).forEach(c=>{const x=document.createElement('span');x.textContent=c;ico.appendChild(x)});h.appendChild(ico);
+const E=IC.slice(0,10);E.forEach(c=>{const x=document.createElement('span');x.textContent=c;ico.appendChild(x)});h.appendChild(ico);
 const hr=h.getBoundingClientRect(),er=L[0].getBoundingClientRect(),lr=L[L.length-1].getBoundingClientRect();
-ico.style.top=(er.top-hr.top+er.height/2)+'px';ico.style.left=(er.left-hr.left)+'px';ico.style.width=(lr.right-er.left)+'px';ico.style.right='auto';
-const kids=[...ico.children];let j=0;
-const pop=()=>{if(j<kids.length){kids[j++].classList.add('on');timer=setTimeout(pop,70);return}
-timer=setTimeout(()=>{ico.classList.add('out');timer=setTimeout(()=>{ico.remove();ico=null;type()},350)},650)};
-let i=0;
-const type=()=>{if(i>=L.length)return;L[i++].classList.add('on');timer=setTimeout(type,60)};
-timer=setTimeout(pop,500)};
+const one=Math.abs(er.top-lr.top)<4;
+ico.style.top=((one?er.top+er.height/2:(er.top+lr.top+lr.height)/2)-hr.top)+'px';
+if(one){ico.style.left=(er.left-hr.left)+'px';ico.style.width=(lr.right-er.left)+'px'}else{ico.style.left='0';ico.style.width='100%'}
+const kids=[...ico.children];let i=0;
+const type=()=>{if(i>=L.length){timer=setTimeout(()=>{ico&&ico.remove();ico=null},400);return}
+L[i].classList.add('on');const k=Math.min(kids.length-1,Math.floor((i+4)*kids.length/L.length));for(let n=0;n<=k;n++)kids[n].classList.add('off');i++;
+if(i>=L.length)kids.forEach(x=>x.classList.add('off'));timer=setTimeout(type,70)};
+timer=setTimeout(type,1500)};
 run();document.addEventListener('langchange',run)})();
