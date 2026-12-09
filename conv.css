@@ -365,10 +365,9 @@ html.ld .hero2 h1,html.ld .hero2 .sub,html.ld .hero2 .stage,html.ld .hero2 .cta,
 .ldr-n{position:absolute;display:flex;align-items:baseline;gap:.15em;font:300 clamp(3.4rem,11vw,6.5rem)/1 var(--fb);letter-spacing:-.05em;transition:opacity .4s,transform .5s cubic-bezier(.6,0,.2,1)}
 .ldr-n i{font:300 .4em var(--fb);font-style:normal;color:var(--lime);letter-spacing:0}
 .ldr-t{position:absolute;top:calc(50% + clamp(2.4rem,6vw,3.6rem));font:500 .7rem var(--fb);letter-spacing:.22em;color:var(--mute);transition:opacity .4s}
-.ldr-ring{position:absolute;left:50%;top:50%;width:0;height:0;--r:clamp(112px,21vmin,200px);transition:transform .7s cubic-bezier(.6,0,.2,1),opacity .5s}
-.ldr-ring span{position:absolute;left:0;top:0;font-size:clamp(1.95rem,6.2vmin,3.4rem);line-height:1;translate:-50% -50%;rotate:var(--a);transform:translateX(var(--r)) rotate(calc(var(--a) * -1));scale:0;opacity:0;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;}
-.ldr-ring span.on{opacity:1;scale:1;animation:ldpop .5s cubic-bezier(.2,.9,.3,1) both}
-@keyframes ldpop{0%{scale:0;opacity:0}55%{scale:1.4;opacity:1}78%{scale:.9}100%{scale:1}}
+.ldr-ring{position:absolute;left:50%;top:50%;width:0;height:0;--r:clamp(120px,24vmin,230px);transition:transform .7s cubic-bezier(.6,0,.2,1),opacity .5s}
+.ldr-ring span{position:absolute;left:0;top:0;font-size:clamp(1.8rem,5.4vmin,3rem);line-height:1;translate:-50% -50%;rotate:var(--a);transform:translateX(var(--r)) rotate(calc(var(--a) * -1)) scale(.2);opacity:0;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.ldr-ring span.on{opacity:1;transform:translateX(var(--r)) rotate(calc(var(--a) * -1)) scale(1)}
 .ldr.collapse .ldr-ring{transform:scale(.05);opacity:0}.ldr.collapse .ldr-n,.ldr.collapse .ldr-t{opacity:0}
 .ldr-h{position:absolute;display:flex;font:300 clamp(1.8rem,7.4vw,3.6rem)/1 var(--fb);letter-spacing:-.04em;color:var(--lime)}
 .ldr-h span{opacity:0;transform:translateY(.5em);transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1)}.ldr-h span.on{opacity:1;transform:none}
