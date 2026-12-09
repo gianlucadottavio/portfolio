@@ -343,7 +343,7 @@ header.top{position:sticky!important;top:0;z-index:60;background:rgba(0,0,0,.94)
 .wrap.hero:has(.sel){display:flex;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}.wrap.hero .sel{margin:0 0 1.2rem;white-space:nowrap}
 
 /* Pulsanti vivi: anello che si espande e svanisce, come il ripple del toggle (due onde sfasate) */
-.book{position:relative}
+.book{position:relative}.mcta.book{position:fixed}
 .book::before,.book::after{content:'';position:absolute;inset:0;border-radius:inherit;outline:1.5px solid var(--lime);outline-offset:0;pointer-events:none;opacity:0;animation:bring 3.2s cubic-bezier(.2,.6,.3,1) infinite;will-change:outline-offset,opacity}
 .book::after{animation-delay:1.6s}
 .btn.ghost.book::before,.btn.ghost.book::after{outline-color:rgba(255,96,0,.9)}
